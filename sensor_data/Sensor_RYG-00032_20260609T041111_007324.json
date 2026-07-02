@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-09T04:11:11",
+  "SensorID": "RYG-00032",
+  "FactoryID": "FAC-015",
+  "FactoryName": "Rayuga Energy Plant - Surat",
+  "City": "Surat",
+  "State": "Gujarat",
+  "Latitude": 21.154009,
+  "Longitude": 72.839931,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 30.84,
+  "Humidity": 52.47,
+  "Pressure": 1.49,
+  "Vibration": 2.43,
+  "Voltage": 222.72,
+  "Current": 16.22,
+  "BatteryLevel": 87.6,
+  "SignalStrength": 76.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

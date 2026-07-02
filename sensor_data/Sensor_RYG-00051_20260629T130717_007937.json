@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-29T13:07:17",
+  "SensorID": "RYG-00051",
+  "FactoryID": "FAC-005",
+  "FactoryName": "Rayuga Heavy Industries - Noida",
+  "City": "Noida",
+  "State": "Uttar Pradesh",
+  "Latitude": 28.531222,
+  "Longitude": 77.433902,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 38.5,
+  "Humidity": 54.65,
+  "Pressure": 4.91,
+  "Vibration": 1.45,
+  "Voltage": 215.01,
+  "Current": 15.04,
+  "BatteryLevel": 95.5,
+  "SignalStrength": 78.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

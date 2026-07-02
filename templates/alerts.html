@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block title %}Alerts — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="container-fluid">
+  <div class="page-header">
+    <div class="eyebrow">EXCEPTION MONITORING</div>
+    <h1 class="h3">Active Alerts</h1>
+    <p class="text-muted mb-0">Sensors currently reporting abnormal readings, low battery, or offline status.</p>
+  </div>
+
+  <div class="row g-3 mb-3">
+    <div class="col-6 col-md-3"><div class="kpi-card kpi-alert"><div class="kpi-label">Critical</div><div class="kpi-value" id="countCritical">—</div></div></div>
+    <div class="col-6 col-md-3"><div class="kpi-card" style="border-left-color:var(--amber-alert);"><div class="kpi-label">Warning</div><div class="kpi-value" id="countWarning">—</div></div></div>
+    <div class="col-6 col-md-3"><div class="kpi-card" style="border-left-color:var(--steel-blue);"><div class="kpi-label">Low Battery</div><div class="kpi-value" id="countLowBattery">—</div></div></div>
+    <div class="col-6 col-md-3"><div class="kpi-card kpi-offline"><div class="kpi-label">Offline Devices</div><div class="kpi-value" id="countOffline">—</div></div></div>
+  </div>
+
+  <div class="panel mb-4">
+    <div class="panel-title"><span>All Active Alerts</span></div>
+    <div class="table-responsive">
+      <table class="table data-table mb-0">
+        <thead>
+          <tr><th>Sensor ID</th><th>Factory</th><th>City</th><th>Type</th><th>Reading Snapshot</th><th>Alert</th><th>Status</th><th>Last Updated</th></tr>
+        </thead>
+        <tbody id="alertsBody"><tr><td colspan="8" class="text-center text-muted py-4">Loading...</td></tr></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+function snapshot(r) {
+  return `T:${r.temperature}°C  P:${r.pressure}bar  V:${r.vibration}mm/s`;
+}
+
+async function loadAlerts() {
+  const res = await fetch('/api/alerts');
+  const data = await res.json();
+
+  const counts = { Critical: 0, Warning: 0, 'Low Battery': 0, Offline: 0 };
+  data.forEach(r => {
+    if (counts[r.alert_status] !== undefined) counts[r.alert_status]++;
+    if (r.device_status === 'Offline') counts.Offline++;
+  });
+  document.getElementById('countCritical').textContent = counts.Critical;
+  document.getElementById('countWarning').textContent = counts.Warning;
+  document.getElementById('countLowBattery').textContent = counts['Low Battery'];
+  document.getElementById('countOffline').textContent = counts.Offline;
+
+  const tbody = document.getElementById('alertsBody');
+  tbody.innerHTML = data.length ? data.map(r => `
+    <tr>
+      <td><a class="sensor-id-link" href="/device/${r.sensor_id}">${r.sensor_id}</a></td>
+      <td>${r.factory_name}</td>
+      <td>${r.city}</td>
+      <td>${r.sensor_type}</td>
+      <td class="mono">${snapshot(r)}</td>
+      <td>${alertPillHTML(r.alert_status)}</td>
+      <td>${statusPillHTML(r.device_status)}</td>
+      <td class="mono">${timeAgo(r.last_updated)}</td>
+    </tr>
+  `).join('') : '<tr><td colspan="8" class="text-center text-muted py-4">No active alerts. All systems nominal.</td></tr>';
+}
+
+loadAlerts();
+setInterval(loadAlerts, 15000);
+</script>
+{% endblock %}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-12T01:44:10",
+  "SensorID": "RYG-00110",
+  "FactoryID": "FAC-024",
+  "FactoryName": "Rayuga Precision Works - Nagpur",
+  "City": "Nagpur",
+  "State": "Maharashtra",
+  "Latitude": 21.13052,
+  "Longitude": 79.081038,
+  "SensorType": "Flow Sensor",
+  "Temperature": 62.49,
+  "Humidity": 64.6,
+  "Pressure": 3.83,
+  "Vibration": 2.96,
+  "Voltage": 231.35,
+  "Current": 11.9,
+  "BatteryLevel": 58.3,
+  "SignalStrength": 88.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

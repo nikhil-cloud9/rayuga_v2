@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-30T11:32:18",
+  "SensorID": "RYG-00003",
+  "FactoryID": "FAC-033",
+  "FactoryName": "Rayuga Energy Plant - Nagpur",
+  "City": "Nagpur",
+  "State": "Maharashtra",
+  "Latitude": 21.09878,
+  "Longitude": 79.060064,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 48.44,
+  "Humidity": 32.68,
+  "Pressure": 2.2,
+  "Vibration": 2.32,
+  "Voltage": 216.17,
+  "Current": 13.92,
+  "BatteryLevel": 41.1,
+  "SignalStrength": 97.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-31T20:27:46",
+  "SensorID": "RYG-00061",
+  "FactoryID": "FAC-038",
+  "FactoryName": "Rayuga Plastics Division - Chennai",
+  "City": "Chennai",
+  "State": "Tamil Nadu",
+  "Latitude": 13.087259,
+  "Longitude": 80.30416,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 40.83,
+  "Humidity": 31.61,
+  "Pressure": 3.43,
+  "Vibration": 0.65,
+  "Voltage": 214.4,
+  "Current": 14.07,
+  "BatteryLevel": 91.9,
+  "SignalStrength": 28.1,
+  "DeviceStatus": "Offline",
+  "AlertStatus": "Offline"
+}

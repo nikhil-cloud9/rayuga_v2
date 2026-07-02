@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-28T20:03:12",
+  "SensorID": "RYG-00033",
+  "FactoryID": "FAC-015",
+  "FactoryName": "Rayuga Precision Works - Mumbai",
+  "City": "Mumbai",
+  "State": "Maharashtra",
+  "Latitude": 19.033099,
+  "Longitude": 72.89081,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 42.24,
+  "Humidity": 33.88,
+  "Pressure": 3.81,
+  "Vibration": 2.85,
+  "Voltage": 211.75,
+  "Current": 14.78,
+  "BatteryLevel": 95.5,
+  "SignalStrength": 92.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

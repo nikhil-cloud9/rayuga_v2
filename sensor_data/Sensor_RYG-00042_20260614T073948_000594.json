@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T07:39:48",
+  "SensorID": "RYG-00042",
+  "FactoryID": "FAC-004",
+  "FactoryName": "Rayuga Power Systems - Guwahati",
+  "City": "Guwahati",
+  "State": "Assam",
+  "Latitude": 26.142636,
+  "Longitude": 91.772665,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 28.66,
+  "Humidity": 61.33,
+  "Pressure": 3.55,
+  "Vibration": 0.12,
+  "Voltage": 223.85,
+  "Current": 4.1,
+  "BatteryLevel": 14.6,
+  "SignalStrength": 61.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Low Battery"
+}

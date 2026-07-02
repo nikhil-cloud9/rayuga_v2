@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-30T12:42:21",
+  "SensorID": "RYG-00094",
+  "FactoryID": "FAC-025",
+  "FactoryName": "Rayuga Textile Mill - Pune",
+  "City": "Pune",
+  "State": "Maharashtra",
+  "Latitude": 18.556073,
+  "Longitude": 73.883259,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 49.47,
+  "Humidity": 64.31,
+  "Pressure": 1.15,
+  "Vibration": 2.13,
+  "Voltage": 237.61,
+  "Current": 5.26,
+  "BatteryLevel": 66.1,
+  "SignalStrength": 64.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

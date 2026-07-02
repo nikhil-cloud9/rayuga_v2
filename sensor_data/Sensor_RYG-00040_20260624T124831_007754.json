@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T12:48:31",
+  "SensorID": "RYG-00040",
+  "FactoryID": "FAC-036",
+  "FactoryName": "Rayuga Precision Works - Vijayawada",
+  "City": "Vijayawada",
+  "State": "Andhra Pradesh",
+  "Latitude": 16.543649,
+  "Longitude": 80.605538,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 61.41,
+  "Humidity": 62.8,
+  "Pressure": 5.29,
+  "Vibration": 3.1,
+  "Voltage": 228.53,
+  "Current": 12.25,
+  "BatteryLevel": 77.9,
+  "SignalStrength": 86.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

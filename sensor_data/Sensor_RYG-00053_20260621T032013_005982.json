@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T03:20:13",
+  "SensorID": "RYG-00053",
+  "FactoryID": "FAC-011",
+  "FactoryName": "Rayuga Textile Mill - Surat",
+  "City": "Surat",
+  "State": "Gujarat",
+  "Latitude": 21.208127,
+  "Longitude": 72.818053,
+  "SensorType": "Energy Meter",
+  "Temperature": 50.53,
+  "Humidity": 48.26,
+  "Pressure": 5.02,
+  "Vibration": 0.49,
+  "Voltage": 230.32,
+  "Current": 10.41,
+  "BatteryLevel": 54.3,
+  "SignalStrength": 21.3,
+  "DeviceStatus": "Offline",
+  "AlertStatus": "Offline"
+}

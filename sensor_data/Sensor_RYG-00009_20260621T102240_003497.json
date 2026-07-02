@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T10:22:40",
+  "SensorID": "RYG-00009",
+  "FactoryID": "FAC-024",
+  "FactoryName": "Rayuga Energy Plant - Delhi",
+  "City": "Delhi",
+  "State": "Delhi",
+  "Latitude": 28.73704,
+  "Longitude": 77.114352,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 53.66,
+  "Humidity": 48.19,
+  "Pressure": 4.91,
+  "Vibration": 1.73,
+  "Voltage": 221.05,
+  "Current": 2.69,
+  "BatteryLevel": 65.1,
+  "SignalStrength": 88.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

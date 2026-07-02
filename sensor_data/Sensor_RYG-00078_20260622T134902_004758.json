@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-22T13:49:02",
+  "SensorID": "RYG-00078",
+  "FactoryID": "FAC-019",
+  "FactoryName": "Rayuga Auto Components - Ludhiana",
+  "City": "Ludhiana",
+  "State": "Punjab",
+  "Latitude": 30.905794,
+  "Longitude": 75.807341,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 56.8,
+  "Humidity": 36.9,
+  "Pressure": 4.11,
+  "Vibration": 2.44,
+  "Voltage": 235.57,
+  "Current": 4.59,
+  "BatteryLevel": 44.1,
+  "SignalStrength": 74.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

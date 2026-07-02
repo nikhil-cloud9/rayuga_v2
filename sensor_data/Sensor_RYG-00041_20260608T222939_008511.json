@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-08T22:29:39",
+  "SensorID": "RYG-00041",
+  "FactoryID": "FAC-016",
+  "FactoryName": "Rayuga Power Systems - Dehradun",
+  "City": "Dehradun",
+  "State": "Uttarakhand",
+  "Latitude": 30.350103,
+  "Longitude": 78.0791,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 57.21,
+  "Humidity": 39.66,
+  "Pressure": 1.15,
+  "Vibration": 0.85,
+  "Voltage": 221.09,
+  "Current": 16.17,
+  "BatteryLevel": 80.0,
+  "SignalStrength": 79.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

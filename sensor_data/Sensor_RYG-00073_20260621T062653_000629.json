@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T06:26:53",
+  "SensorID": "RYG-00073",
+  "FactoryID": "FAC-035",
+  "FactoryName": "Rayuga Auto Components - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.669769,
+  "Longitude": 75.900258,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 32.36,
+  "Humidity": 39.22,
+  "Pressure": 3.67,
+  "Vibration": 8.34,
+  "Voltage": 216.72,
+  "Current": 17.05,
+  "BatteryLevel": 61.5,
+  "SignalStrength": 94.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

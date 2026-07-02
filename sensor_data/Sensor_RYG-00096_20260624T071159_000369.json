@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T07:11:59",
+  "SensorID": "RYG-00096",
+  "FactoryID": "FAC-032",
+  "FactoryName": "Rayuga Auto Components - Dehradun",
+  "City": "Dehradun",
+  "State": "Uttarakhand",
+  "Latitude": 30.346487,
+  "Longitude": 78.071981,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 33.94,
+  "Humidity": 50.03,
+  "Pressure": 4.25,
+  "Vibration": 0.92,
+  "Voltage": 227.11,
+  "Current": 3.59,
+  "BatteryLevel": 74.7,
+  "SignalStrength": 60.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-25T00:53:42",
+  "SensorID": "RYG-00107",
+  "FactoryID": "FAC-025",
+  "FactoryName": "Rayuga Electronics Unit - Pune",
+  "City": "Pune",
+  "State": "Maharashtra",
+  "Latitude": 18.563289,
+  "Longitude": 73.86428,
+  "SensorType": "Gas Sensor",
+  "Temperature": 62.17,
+  "Humidity": 66.66,
+  "Pressure": 2.83,
+  "Vibration": 1.72,
+  "Voltage": 237.72,
+  "Current": 16.97,
+  "BatteryLevel": 63.3,
+  "SignalStrength": 81.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

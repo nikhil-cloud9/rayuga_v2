@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-05T16:29:34",
+  "SensorID": "RYG-00013",
+  "FactoryID": "FAC-030",
+  "FactoryName": "Rayuga Electronics Unit - Coimbatore",
+  "City": "Coimbatore",
+  "State": "Tamil Nadu",
+  "Latitude": 11.020214,
+  "Longitude": 76.930281,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 62.74,
+  "Humidity": 31.82,
+  "Pressure": 3.99,
+  "Vibration": 2.14,
+  "Voltage": 214.82,
+  "Current": 13.75,
+  "BatteryLevel": 41.1,
+  "SignalStrength": 71.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

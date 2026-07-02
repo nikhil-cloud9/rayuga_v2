@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-31T16:17:55",
+  "SensorID": "RYG-00103",
+  "FactoryID": "FAC-002",
+  "FactoryName": "Rayuga Auto Components - Surat",
+  "City": "Surat",
+  "State": "Gujarat",
+  "Latitude": 21.198323,
+  "Longitude": 72.846275,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 58.56,
+  "Humidity": 66.91,
+  "Pressure": 5.15,
+  "Vibration": 3.44,
+  "Voltage": 226.96,
+  "Current": 16.92,
+  "BatteryLevel": 44.0,
+  "SignalStrength": 91.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

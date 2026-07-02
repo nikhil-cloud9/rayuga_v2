@@ -1,0 +1,230 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="blueprint-bg" style="padding: 2.8rem 0 2.4rem;">
+  <div class="container-fluid position-relative">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <div class="section-eyebrow" style="color:var(--cyan-signal);">LIVE FACTORY NETWORK</div>
+        <h1 style="color:var(--white); font-size:2.2rem;">Smart Factory Monitoring Dashboard</h1>
+        <p style="color:rgba(255,255,255,0.65); max-width:640px;">
+          Real-time visibility into industrial sensors deployed across Rayuga's partner
+          factories nationwide — temperature, pressure, vibration, energy and more,
+          monitored continuously.
+        </p>
+        <div class="hero-stat-strip">
+          <span class="stat-item"><span class="dot led-live"></span>Network status: <strong id="heroStatus">Operational</strong></span>
+          <span class="stat-item">Cities covered: <strong id="heroCities">—</strong></span>
+          <span class="stat-item">Factories monitored: <strong id="heroFactories">—</strong></span>
+        </div>
+      </div>
+      <div class="col-lg-4 hero-ring-wrap">
+        <div class="hero-ring">
+          <svg viewBox="0 0 168 168" width="168" height="168">
+            <defs>
+              <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#2FD0DE"/>
+                <stop offset="100%" stop-color="#2B7BB5"/>
+              </linearGradient>
+            </defs>
+            <circle class="ring-bg" cx="84" cy="84" r="74"></circle>
+            <circle class="ring-fg" id="heroRing" cx="84" cy="84" r="74" stroke-dasharray="0 465"></circle>
+          </svg>
+          <div class="ring-center">
+            <div class="ring-value" id="heroOnlinePct">—</div>
+            <div class="ring-label">Devices Online</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid" style="margin-top:-2.4rem;">
+  <div class="row g-3" id="kpiRow">
+    <!-- KPI cards injected by JS -->
+  </div>
+
+  <div class="row g-3 mt-1">
+    <div class="col-lg-7">
+      <div class="panel h-100">
+        <div class="panel-title">
+          <span>Sensor Status Across Network</span>
+          <span class="section-eyebrow mb-0">REAL-TIME</span>
+        </div>
+        <canvas id="statusChart" height="220"></canvas>
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <div class="panel h-100">
+        <div class="panel-title">
+          <span>Active Alerts Breakdown</span>
+        </div>
+        <canvas id="alertChart" height="220"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3 mt-1 mb-4">
+    <div class="col-12">
+      <div class="panel">
+        <div class="panel-title">
+          <span>Recent Critical &amp; Warning Sensors</span>
+          <a href="{{ url_for('alerts_page') }}" class="btn btn-sm btn-rayuga">View All Alerts</a>
+        </div>
+        <div class="table-responsive">
+          <table class="table data-table mb-0">
+            <thead>
+              <tr>
+                <th>Sensor ID</th><th>Factory</th><th>City</th><th>Type</th>
+                <th>Alert</th><th>Device Status</th><th>Last Updated</th>
+              </tr>
+            </thead>
+            <tbody id="recentAlertsBody">
+              <tr><td colspan="7" class="text-center text-muted py-3">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+async function loadSummary() {
+  const res = await fetch('/api/summary');
+  const d = await res.json();
+
+  document.getElementById('kpiRow').innerHTML = `
+    <div class="col-6 col-lg-2">
+      <div class="kpi-card">
+        <div class="kpi-label">Total Sensors</div>
+        <div class="kpi-value">${d.total_sensors.toLocaleString()}</div>
+        <i class="bi bi-cpu kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="kpi-card kpi-online">
+        <div class="kpi-label">Online</div>
+        <div class="kpi-value">${d.online.toLocaleString()}</div>
+        <i class="bi bi-wifi kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="kpi-card kpi-offline">
+        <div class="kpi-label">Offline</div>
+        <div class="kpi-value">${d.offline.toLocaleString()}</div>
+        <i class="bi bi-wifi-off kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="kpi-card kpi-alert">
+        <div class="kpi-label">Active Alerts</div>
+        <div class="kpi-value">${d.active_alerts.toLocaleString()}</div>
+        <i class="bi bi-exclamation-triangle kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="kpi-card kpi-volume">
+        <div class="kpi-label">Data Points Today</div>
+        <div class="kpi-value">${d.data_points_today.toLocaleString()}</div>
+        <i class="bi bi-database kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-lg-2">
+      <div class="kpi-card">
+        <div class="kpi-label">Maintenance</div>
+        <div class="kpi-value">${d.maintenance.toLocaleString()}</div>
+        <i class="bi bi-tools kpi-icon"></i>
+      </div>
+    </div>
+  `;
+}
+
+async function loadStatusChart() {
+  const res = await fetch('/api/analytics/device-health');
+  const data = await res.json();
+  const ctx = document.getElementById('statusChart');
+  new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: data.map(d => d.device_status),
+      datasets: [{
+        label: 'Devices',
+        data: data.map(d => d.count),
+        backgroundColor: ['#2FB6C4', '#66758A', '#E8A23D'],
+        borderRadius: 4,
+      }]
+    },
+    options: {
+      plugins: { legend: { display: false } },
+      scales: { y: { beginAtZero: true } }
+    }
+  });
+}
+
+async function loadAlertChart() {
+  const res = await fetch('/api/analytics/alerts-breakdown');
+  const data = await res.json();
+  const colors = { 'Normal': '#2FB6C4', 'Warning': '#E8A23D', 'Critical': '#D6483D', 'Low Battery': '#1F5C8B', 'Offline': '#66758A' };
+  const ctx = document.getElementById('alertChart');
+  new Chart(ctx, {
+    type: 'doughnut',
+    data: {
+      labels: data.map(d => d.alert_status),
+      datasets: [{
+        data: data.map(d => d.count),
+        backgroundColor: data.map(d => colors[d.alert_status] || '#999'),
+      }]
+    },
+    options: { plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 } } } } }
+  });
+}
+
+async function loadRecentAlerts() {
+  const res = await fetch('/api/alerts');
+  const data = await res.json();
+  const tbody = document.getElementById('recentAlertsBody');
+  const rows = data.slice(0, 8);
+  if (rows.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="7" class="text-center text-muted py-3">No active alerts. All systems nominal.</td></tr>';
+    return;
+  }
+  tbody.innerHTML = rows.map(r => `
+    <tr>
+      <td><a class="sensor-id-link" href="/device/${r.sensor_id}">${r.sensor_id}</a></td>
+      <td>${r.factory_name}</td>
+      <td>${r.city}</td>
+      <td>${r.sensor_type}</td>
+      <td>${alertPillHTML(r.alert_status)}</td>
+      <td>${statusPillHTML(r.device_status)}</td>
+      <td class="mono">${timeAgo(r.last_updated)}</td>
+    </tr>
+  `).join('');
+}
+
+async function loadHero() {
+  const [summaryRes, adminRes] = await Promise.all([fetch('/api/summary'), fetch('/api/admin/stats')]);
+  const s = await summaryRes.json();
+  const a = await adminRes.json();
+  const pct = s.total_sensors ? Math.round((s.online / s.total_sensors) * 100) : 0;
+  const circumference = 2 * Math.PI * 74;
+  const dash = (pct / 100) * circumference;
+  document.getElementById('heroRing').setAttribute('stroke-dasharray', `${dash} ${circumference}`);
+  document.getElementById('heroOnlinePct').textContent = pct + '%';
+  document.getElementById('heroCities').textContent = a.cities_covered;
+  document.getElementById('heroFactories').textContent = a.factories_covered;
+  document.getElementById('heroStatus').textContent = s.offline > s.online ? 'Degraded' : 'Operational';
+}
+
+loadHero();
+loadSummary();
+loadStatusChart();
+loadAlertChart();
+loadRecentAlerts();
+</script>
+{% endblock %}

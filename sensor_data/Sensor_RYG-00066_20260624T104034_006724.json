@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T10:40:34",
+  "SensorID": "RYG-00066",
+  "FactoryID": "FAC-003",
+  "FactoryName": "Rayuga Textile Mill - Coimbatore",
+  "City": "Coimbatore",
+  "State": "Tamil Nadu",
+  "Latitude": 11.045537,
+  "Longitude": 76.91661,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 29.86,
+  "Humidity": 48.29,
+  "Pressure": 1.35,
+  "Vibration": 0.17,
+  "Voltage": 233.33,
+  "Current": 8.68,
+  "BatteryLevel": 48.2,
+  "SignalStrength": 84.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

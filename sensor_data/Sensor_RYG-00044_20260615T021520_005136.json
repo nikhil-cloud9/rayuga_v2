@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-15T02:15:20",
+  "SensorID": "RYG-00044",
+  "FactoryID": "FAC-013",
+  "FactoryName": "Rayuga Steel Plant - Raipur",
+  "City": "Raipur",
+  "State": "Chhattisgarh",
+  "Latitude": 21.267587,
+  "Longitude": 81.628267,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 44.38,
+  "Humidity": 37.58,
+  "Pressure": 11.39,
+  "Vibration": 0.69,
+  "Voltage": 220.19,
+  "Current": 7.26,
+  "BatteryLevel": 55.9,
+  "SignalStrength": 65.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T03:11:42",
+  "SensorID": "RYG-00072",
+  "FactoryID": "FAC-013",
+  "FactoryName": "Rayuga Steel Plant - Kochi",
+  "City": "Kochi",
+  "State": "Kerala",
+  "Latitude": 9.892765,
+  "Longitude": 76.30725,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 39.58,
+  "Humidity": 59.56,
+  "Pressure": 3.95,
+  "Vibration": 1.35,
+  "Voltage": 234.27,
+  "Current": 2.99,
+  "BatteryLevel": 67.2,
+  "SignalStrength": 86.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

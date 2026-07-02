@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T15:21:39",
+  "SensorID": "RYG-00052",
+  "FactoryID": "FAC-017",
+  "FactoryName": "Rayuga Power Systems - Bengaluru",
+  "City": "Bengaluru",
+  "State": "Karnataka",
+  "Latitude": 12.928926,
+  "Longitude": 77.565915,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 54.7,
+  "Humidity": 42.55,
+  "Pressure": 2.48,
+  "Vibration": 2.91,
+  "Voltage": 237.01,
+  "Current": 11.77,
+  "BatteryLevel": 48.8,
+  "SignalStrength": 76.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

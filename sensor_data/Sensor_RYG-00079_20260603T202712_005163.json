@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-03T20:27:12",
+  "SensorID": "RYG-00079",
+  "FactoryID": "FAC-014",
+  "FactoryName": "Rayuga Plastics Division - Lucknow",
+  "City": "Lucknow",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.843199,
+  "Longitude": 80.940416,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 44.09,
+  "Humidity": 44.01,
+  "Pressure": 2.5,
+  "Vibration": 0.75,
+  "Voltage": 220.59,
+  "Current": 9.18,
+  "BatteryLevel": 91.9,
+  "SignalStrength": 83.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

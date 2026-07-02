@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-27T04:52:01",
+  "SensorID": "RYG-00026",
+  "FactoryID": "FAC-024",
+  "FactoryName": "Rayuga Steel Plant - Lucknow",
+  "City": "Lucknow",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.845561,
+  "Longitude": 80.907387,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 28.15,
+  "Humidity": 63.18,
+  "Pressure": 2.04,
+  "Vibration": 1.81,
+  "Voltage": 223.46,
+  "Current": 16.16,
+  "BatteryLevel": 86.7,
+  "SignalStrength": 90.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

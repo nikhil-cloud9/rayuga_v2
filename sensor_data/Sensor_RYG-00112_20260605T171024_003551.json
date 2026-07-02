@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-05T17:10:24",
+  "SensorID": "RYG-00112",
+  "FactoryID": "FAC-010",
+  "FactoryName": "Rayuga Electronics Unit - Jodhpur",
+  "City": "Jodhpur",
+  "State": "Rajasthan",
+  "Latitude": 26.252459,
+  "Longitude": 73.057171,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 29.22,
+  "Humidity": 69.57,
+  "Pressure": 4.73,
+  "Vibration": 0.95,
+  "Voltage": 225.49,
+  "Current": 9.88,
+  "BatteryLevel": 82.9,
+  "SignalStrength": 73.4,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

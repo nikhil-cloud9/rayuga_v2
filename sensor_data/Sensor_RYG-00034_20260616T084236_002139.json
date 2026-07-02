@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-16T08:42:36",
+  "SensorID": "RYG-00034",
+  "FactoryID": "FAC-032",
+  "FactoryName": "Rayuga Auto Components - Kanpur",
+  "City": "Kanpur",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.406986,
+  "Longitude": 80.3057,
+  "SensorType": "Flow Sensor",
+  "Temperature": 57.7,
+  "Humidity": 47.69,
+  "Pressure": 3.64,
+  "Vibration": 2.62,
+  "Voltage": 238.0,
+  "Current": 11.17,
+  "BatteryLevel": 55.7,
+  "SignalStrength": 93.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

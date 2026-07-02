@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-31T06:30:15",
+  "SensorID": "RYG-00017",
+  "FactoryID": "FAC-017",
+  "FactoryName": "Rayuga Energy Plant - Hubballi",
+  "City": "Hubballi",
+  "State": "Karnataka",
+  "Latitude": 15.339363,
+  "Longitude": 75.130137,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 51.9,
+  "Humidity": 47.73,
+  "Pressure": 4.27,
+  "Vibration": 2.74,
+  "Voltage": 218.63,
+  "Current": 16.65,
+  "BatteryLevel": 96.4,
+  "SignalStrength": 61.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

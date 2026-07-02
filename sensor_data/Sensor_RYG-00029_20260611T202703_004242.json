@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-11T20:27:03",
+  "SensorID": "RYG-00029",
+  "FactoryID": "FAC-034",
+  "FactoryName": "Rayuga Energy Plant - Bhubaneswar",
+  "City": "Bhubaneswar",
+  "State": "Odisha",
+  "Latitude": 20.340785,
+  "Longitude": 85.791013,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 49.93,
+  "Humidity": 41.23,
+  "Pressure": 3.78,
+  "Vibration": 1.07,
+  "Voltage": 221.25,
+  "Current": 8.87,
+  "BatteryLevel": 64.1,
+  "SignalStrength": 82.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

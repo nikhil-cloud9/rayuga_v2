@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-26T05:10:32",
+  "SensorID": "RYG-00005",
+  "FactoryID": "FAC-001",
+  "FactoryName": "Rayuga Power Systems - Patna",
+  "City": "Patna",
+  "State": "Bihar",
+  "Latitude": 25.603027,
+  "Longitude": 85.168543,
+  "SensorType": "Gas Sensor",
+  "Temperature": 63.26,
+  "Humidity": 37.57,
+  "Pressure": 3.59,
+  "Vibration": 3.43,
+  "Voltage": 211.49,
+  "Current": 4.32,
+  "BatteryLevel": 77.8,
+  "SignalStrength": 92.8,
+  "DeviceStatus": "Maintenance",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+{% block title %}Analytics — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="container-fluid">
+  <div class="page-header">
+    <div class="eyebrow">NETWORK ANALYTICS</div>
+    <h1 class="h3">Analytics &amp; Trends</h1>
+    <p class="text-muted mb-0">Aggregated insight across the entire Rayuga sensor fleet.</p>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-lg-6">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Temperature Trend (Hourly Avg.)</span></div>
+        <canvas id="tempTrendChart" height="220"></canvas>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Device Health</span></div>
+        <canvas id="deviceHealthChart" height="220"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-lg-6">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Active Alerts by Type</span></div>
+        <canvas id="alertsChart" height="220"></canvas>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Factory-wise Devices</span></div>
+        <canvas id="factoryChart" height="220"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-12">
+      <div class="panel">
+        <div class="panel-title"><span>Sensor Status Distribution by Type</span></div>
+        <canvas id="statusDistChart" height="120"></canvas>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+const palette = ['#1F5C8B', '#2FB6C4', '#E8A23D', '#D6483D', '#66758A', '#2B7BB5', '#93650f', '#117683'];
+
+async function tempTrend() {
+  const res = await fetch('/api/analytics/temperature-trend');
+  const data = await res.json();
+  new Chart(document.getElementById('tempTrendChart'), {
+    type: 'line',
+    data: {
+      labels: data.map(d => d.hour_bucket.slice(-2) + ':00'),
+      datasets: [{
+        label: 'Avg Temp (°C)',
+        data: data.map(d => d.avg_temp),
+        borderColor: '#1F5C8B',
+        backgroundColor: 'rgba(31,92,139,0.12)',
+        fill: true, tension: 0.35, pointRadius: 2,
+      }]
+    },
+    options: { plugins: { legend: { display: false } } }
+  });
+}
+
+async function deviceHealth() {
+  const res = await fetch('/api/analytics/device-health');
+  const data = await res.json();
+  new Chart(document.getElementById('deviceHealthChart'), {
+    type: 'pie',
+    data: {
+      labels: data.map(d => d.device_status),
+      datasets: [{ data: data.map(d => d.count), backgroundColor: ['#2FB6C4', '#66758A', '#E8A23D'] }]
+    },
+    options: { plugins: { legend: { position: 'bottom' } } }
+  });
+}
+
+async function alertsBreakdown() {
+  const res = await fetch('/api/analytics/alerts-breakdown');
+  const data = await res.json();
+  const colors = { 'Normal': '#2FB6C4', 'Warning': '#E8A23D', 'Critical': '#D6483D', 'Low Battery': '#1F5C8B', 'Offline': '#66758A' };
+  new Chart(document.getElementById('alertsChart'), {
+    type: 'bar',
+    data: {
+      labels: data.map(d => d.alert_status),
+      datasets: [{ data: data.map(d => d.count), backgroundColor: data.map(d => colors[d.alert_status] || '#999'), borderRadius: 4 }]
+    },
+    options: { indexAxis: 'y', plugins: { legend: { display: false } } }
+  });
+}
+
+async function factoryDevices() {
+  const res = await fetch('/api/analytics/factory-devices');
+  const data = await res.json();
+  new Chart(document.getElementById('factoryChart'), {
+    type: 'bar',
+    data: {
+      labels: data.map(d => d.factory_name),
+      datasets: [{ data: data.map(d => d.count), backgroundColor: '#2B7BB5', borderRadius: 4 }]
+    },
+    options: { plugins: { legend: { display: false } }, scales: { x: { ticks: { autoSkip: false, maxRotation: 60, minRotation: 40, font: { size: 9 } } } } }
+  });
+}
+
+async function statusDistribution() {
+  const res = await fetch('/api/analytics/status-distribution');
+  const data = await res.json();
+  const types = [...new Set(data.map(d => d.sensor_type))];
+  const statuses = [...new Set(data.map(d => d.device_status))];
+  const statusColors = { 'Online': '#2FB6C4', 'Offline': '#66758A', 'Maintenance': '#E8A23D' };
+
+  const datasets = statuses.map(st => ({
+    label: st,
+    data: types.map(t => {
+      const match = data.find(d => d.sensor_type === t && d.device_status === st);
+      return match ? match.count : 0;
+    }),
+    backgroundColor: statusColors[st] || '#999',
+  }));
+
+  new Chart(document.getElementById('statusDistChart'), {
+    type: 'bar',
+    data: { labels: types, datasets },
+    options: { responsive: true, scales: { x: { stacked: true }, y: { stacked: true, beginAtZero: true } } }
+  });
+}
+
+tempTrend();
+deviceHealth();
+alertsBreakdown();
+factoryDevices();
+statusDistribution();
+</script>
+{% endblock %}

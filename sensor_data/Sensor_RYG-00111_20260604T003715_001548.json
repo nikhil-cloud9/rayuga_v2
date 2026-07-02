@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-04T00:37:15",
+  "SensorID": "RYG-00111",
+  "FactoryID": "FAC-032",
+  "FactoryName": "Rayuga Precision Works - Kanpur",
+  "City": "Kanpur",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.401165,
+  "Longitude": 80.323906,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 38.69,
+  "Humidity": 50.02,
+  "Pressure": 1.85,
+  "Vibration": 1.77,
+  "Voltage": 212.68,
+  "Current": 4.99,
+  "BatteryLevel": 57.0,
+  "SignalStrength": 76.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

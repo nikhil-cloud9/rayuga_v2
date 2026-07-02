@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-10T19:11:57",
+  "SensorID": "RYG-00085",
+  "FactoryID": "FAC-030",
+  "FactoryName": "Rayuga Heavy Industries - Madurai",
+  "City": "Madurai",
+  "State": "Tamil Nadu",
+  "Latitude": 9.955611,
+  "Longitude": 78.139391,
+  "SensorType": "Flow Sensor",
+  "Temperature": 30.11,
+  "Humidity": 55.11,
+  "Pressure": 2.65,
+  "Vibration": 3.07,
+  "Voltage": 213.33,
+  "Current": 7.87,
+  "BatteryLevel": 9.6,
+  "SignalStrength": 95.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Low Battery"
+}

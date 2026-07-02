@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-20T01:04:16",
+  "SensorID": "RYG-00019",
+  "FactoryID": "FAC-010",
+  "FactoryName": "Rayuga Power Systems - Vadodara",
+  "City": "Vadodara",
+  "State": "Gujarat",
+  "Latitude": 22.332778,
+  "Longitude": 73.21731,
+  "SensorType": "Energy Meter",
+  "Temperature": 56.47,
+  "Humidity": 47.91,
+  "Pressure": 2.5,
+  "Vibration": 1.04,
+  "Voltage": 212.01,
+  "Current": 6.25,
+  "BatteryLevel": 68.7,
+  "SignalStrength": 67.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-04T20:06:14",
+  "SensorID": "RYG-00118",
+  "FactoryID": "FAC-013",
+  "FactoryName": "Rayuga Precision Works - Durgapur",
+  "City": "Durgapur",
+  "State": "West Bengal",
+  "Latitude": 23.525979,
+  "Longitude": 87.313563,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 35.06,
+  "Humidity": 47.51,
+  "Pressure": 11.04,
+  "Vibration": 1.2,
+  "Voltage": 214.22,
+  "Current": 6.89,
+  "BatteryLevel": 54.5,
+  "SignalStrength": 88.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

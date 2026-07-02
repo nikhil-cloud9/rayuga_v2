@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T00:13:51",
+  "SensorID": "RYG-00098",
+  "FactoryID": "FAC-035",
+  "FactoryName": "Rayuga Heavy Industries - Ranchi",
+  "City": "Ranchi",
+  "State": "Jharkhand",
+  "Latitude": 23.386054,
+  "Longitude": 85.357672,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 64.51,
+  "Humidity": 32.79,
+  "Pressure": 1.46,
+  "Vibration": 3.09,
+  "Voltage": 224.19,
+  "Current": 16.04,
+  "BatteryLevel": 79.5,
+  "SignalStrength": 97.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

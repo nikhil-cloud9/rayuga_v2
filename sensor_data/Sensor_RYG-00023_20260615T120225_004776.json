@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-15T12:02:25",
+  "SensorID": "RYG-00023",
+  "FactoryID": "FAC-017",
+  "FactoryName": "Rayuga Plastics Division - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.685416,
+  "Longitude": 75.808025,
+  "SensorType": "Energy Meter",
+  "Temperature": 41.3,
+  "Humidity": 48.19,
+  "Pressure": 4.36,
+  "Vibration": 0.57,
+  "Voltage": 237.08,
+  "Current": 12.82,
+  "BatteryLevel": 70.1,
+  "SignalStrength": 83.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

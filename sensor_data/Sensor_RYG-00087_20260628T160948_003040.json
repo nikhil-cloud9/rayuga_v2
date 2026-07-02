@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-28T16:09:48",
+  "SensorID": "RYG-00087",
+  "FactoryID": "FAC-029",
+  "FactoryName": "Rayuga Energy Plant - Thiruvananthapuram",
+  "City": "Thiruvananthapuram",
+  "State": "Kerala",
+  "Latitude": 8.572889,
+  "Longitude": 76.946145,
+  "SensorType": "Energy Meter",
+  "Temperature": 44.88,
+  "Humidity": 54.61,
+  "Pressure": 1.15,
+  "Vibration": 1.27,
+  "Voltage": 217.53,
+  "Current": 16.35,
+  "BatteryLevel": 75.8,
+  "SignalStrength": 99.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

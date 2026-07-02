@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-31T08:30:01",
+  "SensorID": "RYG-00014",
+  "FactoryID": "FAC-004",
+  "FactoryName": "Rayuga Auto Components - Raipur",
+  "City": "Raipur",
+  "State": "Chhattisgarh",
+  "Latitude": 21.223362,
+  "Longitude": 81.612028,
+  "SensorType": "Energy Meter",
+  "Temperature": 56.28,
+  "Humidity": 55.75,
+  "Pressure": 1.9,
+  "Vibration": 2.16,
+  "Voltage": 220.93,
+  "Current": 11.79,
+  "BatteryLevel": 81.6,
+  "SignalStrength": 12.1,
+  "DeviceStatus": "Offline",
+  "AlertStatus": "Offline"
+}

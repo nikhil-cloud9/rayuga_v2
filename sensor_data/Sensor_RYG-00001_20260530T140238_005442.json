@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-30T14:02:38",
+  "SensorID": "RYG-00001",
+  "FactoryID": "FAC-015",
+  "FactoryName": "Rayuga Power Systems - Mysuru",
+  "City": "Mysuru",
+  "State": "Karnataka",
+  "Latitude": 12.248301,
+  "Longitude": 76.616903,
+  "SensorType": "Gas Sensor",
+  "Temperature": 43.63,
+  "Humidity": 56.8,
+  "Pressure": 2.87,
+  "Vibration": 3.27,
+  "Voltage": 234.72,
+  "Current": 2.06,
+  "BatteryLevel": 86.6,
+  "SignalStrength": 93.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

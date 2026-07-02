@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-15T03:38:52",
+  "SensorID": "RYG-00035",
+  "FactoryID": "FAC-037",
+  "FactoryName": "Rayuga Textile Mill - Hubballi",
+  "City": "Hubballi",
+  "State": "Karnataka",
+  "Latitude": 15.387035,
+  "Longitude": 75.162238,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 41.48,
+  "Humidity": 46.94,
+  "Pressure": 2.91,
+  "Vibration": 0.64,
+  "Voltage": 239.25,
+  "Current": 4.35,
+  "BatteryLevel": 97.7,
+  "SignalStrength": 70.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

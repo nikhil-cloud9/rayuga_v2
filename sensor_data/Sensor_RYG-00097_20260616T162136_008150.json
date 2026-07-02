@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-16T16:21:36",
+  "SensorID": "RYG-00097",
+  "FactoryID": "FAC-026",
+  "FactoryName": "Rayuga Power Systems - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.718164,
+  "Longitude": 75.846586,
+  "SensorType": "Energy Meter",
+  "Temperature": 35.09,
+  "Humidity": 57.28,
+  "Pressure": 2.03,
+  "Vibration": 1.33,
+  "Voltage": 211.14,
+  "Current": 15.46,
+  "BatteryLevel": 43.0,
+  "SignalStrength": 61.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

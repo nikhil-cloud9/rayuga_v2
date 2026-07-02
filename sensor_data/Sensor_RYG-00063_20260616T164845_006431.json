@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-16T16:48:45",
+  "SensorID": "RYG-00063",
+  "FactoryID": "FAC-036",
+  "FactoryName": "Rayuga Electronics Unit - Vijayawada",
+  "City": "Vijayawada",
+  "State": "Andhra Pradesh",
+  "Latitude": 16.522893,
+  "Longitude": 80.633368,
+  "SensorType": "Flow Sensor",
+  "Temperature": 40.22,
+  "Humidity": 62.62,
+  "Pressure": 4.48,
+  "Vibration": 1.7,
+  "Voltage": 224.0,
+  "Current": 13.36,
+  "BatteryLevel": 65.5,
+  "SignalStrength": 63.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

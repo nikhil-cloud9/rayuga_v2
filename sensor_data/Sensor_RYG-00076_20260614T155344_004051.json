@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T15:53:44",
+  "SensorID": "RYG-00076",
+  "FactoryID": "FAC-013",
+  "FactoryName": "Rayuga Electronics Unit - Ludhiana",
+  "City": "Ludhiana",
+  "State": "Punjab",
+  "Latitude": 30.920721,
+  "Longitude": 75.862741,
+  "SensorType": "Gas Sensor",
+  "Temperature": 34.91,
+  "Humidity": 47.13,
+  "Pressure": 9.78,
+  "Vibration": 3.11,
+  "Voltage": 218.46,
+  "Current": 10.4,
+  "BatteryLevel": 81.1,
+  "SignalStrength": 95.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

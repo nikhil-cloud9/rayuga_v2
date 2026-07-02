@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-30T09:51:34",
+  "SensorID": "RYG-00086",
+  "FactoryID": "FAC-009",
+  "FactoryName": "Rayuga Textile Mill - Vijayawada",
+  "City": "Vijayawada",
+  "State": "Andhra Pradesh",
+  "Latitude": 16.547947,
+  "Longitude": 80.610136,
+  "SensorType": "Gas Sensor",
+  "Temperature": 35.18,
+  "Humidity": 42.96,
+  "Pressure": 2.27,
+  "Vibration": 2.29,
+  "Voltage": 215.81,
+  "Current": 17.06,
+  "BatteryLevel": 52.8,
+  "SignalStrength": 61.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

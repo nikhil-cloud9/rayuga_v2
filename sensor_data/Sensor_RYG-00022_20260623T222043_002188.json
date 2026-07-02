@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-23T22:20:43",
+  "SensorID": "RYG-00022",
+  "FactoryID": "FAC-022",
+  "FactoryName": "Rayuga Precision Works - Dehradun",
+  "City": "Dehradun",
+  "State": "Uttarakhand",
+  "Latitude": 30.341588,
+  "Longitude": 78.05906,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 36.59,
+  "Humidity": 51.05,
+  "Pressure": 4.51,
+  "Vibration": 1.04,
+  "Voltage": 211.85,
+  "Current": 14.81,
+  "BatteryLevel": 48.4,
+  "SignalStrength": 76.6,
+  "DeviceStatus": "Maintenance",
+  "AlertStatus": "Normal"
+}

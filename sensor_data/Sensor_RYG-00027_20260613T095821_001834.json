@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-13T09:58:21",
+  "SensorID": "RYG-00027",
+  "FactoryID": "FAC-006",
+  "FactoryName": "Rayuga Precision Works - Ahmedabad",
+  "City": "Ahmedabad",
+  "State": "Gujarat",
+  "Latitude": 22.996587,
+  "Longitude": 72.578136,
+  "SensorType": "Gas Sensor",
+  "Temperature": 57.84,
+  "Humidity": 63.61,
+  "Pressure": 9.9,
+  "Vibration": 1.42,
+  "Voltage": 236.4,
+  "Current": 12.98,
+  "BatteryLevel": 41.5,
+  "SignalStrength": 85.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-10T05:05:46",
+  "SensorID": "RYG-00062",
+  "FactoryID": "FAC-003",
+  "FactoryName": "Rayuga Chemical Works - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.682345,
+  "Longitude": 75.838526,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 57.15,
+  "Humidity": 31.28,
+  "Pressure": 2.57,
+  "Vibration": 0.42,
+  "Voltage": 230.56,
+  "Current": 9.01,
+  "BatteryLevel": 69.0,
+  "SignalStrength": 95.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

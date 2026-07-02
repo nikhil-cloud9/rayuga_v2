@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-18T07:30:50",
+  "SensorID": "RYG-00105",
+  "FactoryID": "FAC-024",
+  "FactoryName": "Rayuga Power Systems - Warangal",
+  "City": "Warangal",
+  "State": "Telangana",
+  "Latitude": 17.965403,
+  "Longitude": 79.569724,
+  "SensorType": "Flow Sensor",
+  "Temperature": 33.27,
+  "Humidity": 38.07,
+  "Pressure": 1.17,
+  "Vibration": 8.36,
+  "Voltage": 227.05,
+  "Current": 4.76,
+  "BatteryLevel": 9.5,
+  "SignalStrength": 73.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

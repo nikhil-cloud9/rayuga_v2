@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T03:33:10",
+  "SensorID": "RYG-00025",
+  "FactoryID": "FAC-035",
+  "FactoryName": "Rayuga Plastics Division - Hyderabad",
+  "City": "Hyderabad",
+  "State": "Telangana",
+  "Latitude": 17.350284,
+  "Longitude": 78.512951,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 30.45,
+  "Humidity": 63.04,
+  "Pressure": 3.23,
+  "Vibration": 2.16,
+  "Voltage": 212.18,
+  "Current": 17.15,
+  "BatteryLevel": 98.8,
+  "SignalStrength": 68.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

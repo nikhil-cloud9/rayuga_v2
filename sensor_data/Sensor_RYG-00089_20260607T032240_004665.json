@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-07T03:22:40",
+  "SensorID": "RYG-00089",
+  "FactoryID": "FAC-018",
+  "FactoryName": "Rayuga Plastics Division - Bhubaneswar",
+  "City": "Bhubaneswar",
+  "State": "Odisha",
+  "Latitude": 20.291107,
+  "Longitude": 85.849678,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 56.1,
+  "Humidity": 40.63,
+  "Pressure": 2.32,
+  "Vibration": 2.52,
+  "Voltage": 221.12,
+  "Current": 2.26,
+  "BatteryLevel": 68.5,
+  "SignalStrength": 60.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

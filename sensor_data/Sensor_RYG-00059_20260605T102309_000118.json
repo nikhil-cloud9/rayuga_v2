@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-05T10:23:09",
+  "SensorID": "RYG-00059",
+  "FactoryID": "FAC-009",
+  "FactoryName": "Rayuga Steel Plant - Durgapur",
+  "City": "Durgapur",
+  "State": "West Bengal",
+  "Latitude": 23.474809,
+  "Longitude": 87.295256,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 31.61,
+  "Humidity": 58.88,
+  "Pressure": 2.98,
+  "Vibration": 0.33,
+  "Voltage": 211.34,
+  "Current": 13.37,
+  "BatteryLevel": 41.4,
+  "SignalStrength": 73.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-10T06:38:51",
+  "SensorID": "RYG-00092",
+  "FactoryID": "FAC-005",
+  "FactoryName": "Rayuga Electronics Unit - Chandigarh",
+  "City": "Chandigarh",
+  "State": "Punjab",
+  "Latitude": 30.752695,
+  "Longitude": 76.800042,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 28.63,
+  "Humidity": 42.22,
+  "Pressure": 2.28,
+  "Vibration": 3.33,
+  "Voltage": 220.3,
+  "Current": 2.72,
+  "BatteryLevel": 43.8,
+  "SignalStrength": 67.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

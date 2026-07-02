@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T02:09:43",
+  "SensorID": "RYG-00012",
+  "FactoryID": "FAC-005",
+  "FactoryName": "Rayuga Energy Plant - Jodhpur",
+  "City": "Jodhpur",
+  "State": "Rajasthan",
+  "Latitude": 26.224427,
+  "Longitude": 73.041318,
+  "SensorType": "Gas Sensor",
+  "Temperature": 49.32,
+  "Humidity": 41.02,
+  "Pressure": 4.56,
+  "Vibration": 2.21,
+  "Voltage": 233.44,
+  "Current": 10.79,
+  "BatteryLevel": 73.9,
+  "SignalStrength": 61.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

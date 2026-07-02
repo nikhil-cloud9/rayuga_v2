@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T21:31:56",
+  "SensorID": "RYG-00075",
+  "FactoryID": "FAC-020",
+  "FactoryName": "Rayuga Electronics Unit - Mysuru",
+  "City": "Mysuru",
+  "State": "Karnataka",
+  "Latitude": 12.317775,
+  "Longitude": 76.619432,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 50.24,
+  "Humidity": 37.09,
+  "Pressure": 13.07,
+  "Vibration": 0.23,
+  "Voltage": 230.36,
+  "Current": 5.58,
+  "BatteryLevel": 8.2,
+  "SignalStrength": 60.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

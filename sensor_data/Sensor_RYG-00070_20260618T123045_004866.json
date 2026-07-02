@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-18T12:30:45",
+  "SensorID": "RYG-00070",
+  "FactoryID": "FAC-038",
+  "FactoryName": "Rayuga Steel Plant - Mysuru",
+  "City": "Mysuru",
+  "State": "Karnataka",
+  "Latitude": 12.333504,
+  "Longitude": 76.615522,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 61.06,
+  "Humidity": 40.0,
+  "Pressure": 1.76,
+  "Vibration": 0.5,
+  "Voltage": 224.63,
+  "Current": 13.86,
+  "BatteryLevel": 74.9,
+  "SignalStrength": 71.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

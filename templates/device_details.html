@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% block title %}Device Details — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="container-fluid">
+  <div class="page-header">
+    <div class="eyebrow">DEVICE DETAILS</div>
+    <h1 class="h3 mono" id="pageTitle">{{ sensor_id }}</h1>
+    <p class="text-muted mb-0" id="pageSubtitle">Loading device profile...</p>
+  </div>
+
+  <div id="notFoundBox" class="alert alert-warning d-none">This sensor ID was not found in the network registry.</div>
+
+  <div id="detailContent" class="d-none">
+    <div class="row g-3 mb-3">
+      <div class="col-md-3"><div class="kpi-card"><div class="kpi-label">Device Status</div><div id="statusBadge" class="mt-2"></div></div></div>
+      <div class="col-md-3"><div class="kpi-card"><div class="kpi-label">Alert Status</div><div id="alertBadge" class="mt-2"></div></div></div>
+      <div class="col-md-3 kpi-card-wrap"><div class="kpi-card kpi-online"><div class="kpi-label">Battery Level</div><div class="kpi-value" id="batteryVal">—</div></div></div>
+      <div class="col-md-3"><div class="kpi-card kpi-volume"><div class="kpi-label">Signal Strength</div><div class="kpi-value" id="signalVal">—</div></div></div>
+    </div>
+
+    <div class="row g-3">
+      <div class="col-lg-4">
+        <div class="panel h-100">
+          <div class="panel-title"><span>Factory Information</span></div>
+          <div class="spec-grid">
+            <div class="spec-box"><div class="spec-label">Factory</div><div class="spec-value" id="factoryName" style="font-size:0.95rem;">—</div></div>
+            <div class="spec-box"><div class="spec-label">Factory ID</div><div class="spec-value" id="factoryId">—</div></div>
+            <div class="spec-box"><div class="spec-label">City</div><div class="spec-value" id="cityVal" style="font-size:0.95rem;">—</div></div>
+            <div class="spec-box"><div class="spec-label">State</div><div class="spec-value" id="stateVal" style="font-size:0.95rem;">—</div></div>
+            <div class="spec-box"><div class="spec-label">Sensor Type</div><div class="spec-value" id="typeVal" style="font-size:0.9rem;">—</div></div>
+            <div class="spec-box"><div class="spec-label">Last Updated</div><div class="spec-value" id="updatedVal" style="font-size:0.85rem;">—</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-8">
+        <div class="panel h-100">
+          <div class="panel-title"><span>Live Readings</span></div>
+          <div class="spec-grid">
+            <div class="spec-box"><div class="spec-label">Temperature</div><div class="spec-value" id="tempVal">—</div></div>
+            <div class="spec-box"><div class="spec-label">Humidity</div><div class="spec-value" id="humVal">—</div></div>
+            <div class="spec-box"><div class="spec-label">Pressure</div><div class="spec-value" id="presVal">—</div></div>
+            <div class="spec-box"><div class="spec-label">Vibration</div><div class="spec-value" id="vibVal">—</div></div>
+            <div class="spec-box"><div class="spec-label">Voltage</div><div class="spec-value" id="voltVal">—</div></div>
+            <div class="spec-box"><div class="spec-label">Current</div><div class="spec-value" id="currVal">—</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel mt-3 mb-4">
+      <div class="panel-title"><span>Recent Transmission History</span></div>
+      <div class="table-responsive">
+        <table class="table data-table mb-0">
+          <thead><tr><th>Timestamp</th><th>Temp</th><th>Humidity</th><th>Pressure</th><th>Vibration</th><th>Voltage</th><th>Current</th><th>Battery</th><th>Status</th><th>Alert</th></tr></thead>
+          <tbody id="historyBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+const sensorId = "{{ sensor_id }}";
+
+async function loadDetail() {
+  const res = await fetch(`/api/sensor/${sensorId}`);
+  if (res.status === 404) {
+    document.getElementById('notFoundBox').classList.remove('d-none');
+    document.getElementById('pageSubtitle').textContent = 'Unknown device.';
+    return;
+  }
+  const d = await res.json();
+  const l = d.latest;
+
+  document.getElementById('pageSubtitle').textContent = `${l.sensor_type} · ${l.factory_name}, ${l.city}`;
+  document.getElementById('detailContent').classList.remove('d-none');
+
+  document.getElementById('statusBadge').innerHTML = statusPillHTML(l.device_status);
+  document.getElementById('alertBadge').innerHTML = alertPillHTML(l.alert_status);
+  document.getElementById('batteryVal').textContent = l.battery_level + '%';
+  document.getElementById('signalVal').textContent = l.signal_strength + '%';
+
+  document.getElementById('factoryName').textContent = l.factory_name;
+  document.getElementById('factoryId').textContent = l.factory_id;
+  document.getElementById('cityVal').textContent = l.city;
+  document.getElementById('stateVal').textContent = l.state;
+  document.getElementById('typeVal').textContent = l.sensor_type;
+  document.getElementById('updatedVal').textContent = l.last_updated;
+
+  document.getElementById('tempVal').textContent = l.temperature + ' °C';
+  document.getElementById('humVal').textContent = l.humidity + ' %';
+  document.getElementById('presVal').textContent = l.pressure + ' bar';
+  document.getElementById('vibVal').textContent = l.vibration + ' mm/s';
+  document.getElementById('voltVal').textContent = l.voltage + ' V';
+  document.getElementById('currVal').textContent = l.current + ' A';
+
+  document.getElementById('historyBody').innerHTML = d.history.map(h => `
+    <tr>
+      <td class="mono">${h.timestamp}</td>
+      <td class="mono">${h.temperature}</td>
+      <td class="mono">${h.humidity}</td>
+      <td class="mono">${h.pressure}</td>
+      <td class="mono">${h.vibration}</td>
+      <td class="mono">${h.voltage}</td>
+      <td class="mono">${h.current}</td>
+      <td class="mono">${h.battery_level}%</td>
+      <td>${statusPillHTML(h.device_status)}</td>
+      <td>${alertPillHTML(h.alert_status)}</td>
+    </tr>
+  `).join('');
+}
+
+loadDetail();
+</script>
+{% endblock %}

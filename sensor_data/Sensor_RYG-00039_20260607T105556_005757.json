@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-07T10:55:56",
+  "SensorID": "RYG-00039",
+  "FactoryID": "FAC-012",
+  "FactoryName": "Rayuga Steel Plant - Hyderabad",
+  "City": "Hyderabad",
+  "State": "Telangana",
+  "Latitude": 17.388629,
+  "Longitude": 78.450718,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 47.6,
+  "Humidity": 53.87,
+  "Pressure": 1.64,
+  "Vibration": 0.9,
+  "Voltage": 221.96,
+  "Current": 14.17,
+  "BatteryLevel": 57.4,
+  "SignalStrength": 86.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-20T19:06:19",
+  "SensorID": "RYG-00099",
+  "FactoryID": "FAC-030",
+  "FactoryName": "Rayuga Power Systems - Pune",
+  "City": "Pune",
+  "State": "Maharashtra",
+  "Latitude": 18.478795,
+  "Longitude": 73.849561,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 29.64,
+  "Humidity": 63.9,
+  "Pressure": 2.32,
+  "Vibration": 2.48,
+  "Voltage": 217.34,
+  "Current": 6.55,
+  "BatteryLevel": 66.7,
+  "SignalStrength": 70.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

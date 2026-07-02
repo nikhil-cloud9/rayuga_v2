@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-09T12:02:14",
+  "SensorID": "RYG-00058",
+  "FactoryID": "FAC-006",
+  "FactoryName": "Rayuga Electronics Unit - Kolkata",
+  "City": "Kolkata",
+  "State": "West Bengal",
+  "Latitude": 22.613134,
+  "Longitude": 88.39851,
+  "SensorType": "Energy Meter",
+  "Temperature": 55.57,
+  "Humidity": 50.95,
+  "Pressure": 3.79,
+  "Vibration": 0.26,
+  "Voltage": 212.35,
+  "Current": 10.53,
+  "BatteryLevel": 61.1,
+  "SignalStrength": 82.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

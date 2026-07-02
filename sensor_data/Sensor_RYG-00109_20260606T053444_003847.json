@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-06T05:34:44",
+  "SensorID": "RYG-00109",
+  "FactoryID": "FAC-008",
+  "FactoryName": "Rayuga Energy Plant - Noida",
+  "City": "Noida",
+  "State": "Uttar Pradesh",
+  "Latitude": 28.570529,
+  "Longitude": 77.401041,
+  "SensorType": "Energy Meter",
+  "Temperature": 46.11,
+  "Humidity": 46.64,
+  "Pressure": 5.04,
+  "Vibration": 2.36,
+  "Voltage": 227.07,
+  "Current": 4.05,
+  "BatteryLevel": 47.7,
+  "SignalStrength": 87.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

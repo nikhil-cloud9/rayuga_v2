@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T14:03:50",
+  "SensorID": "RYG-00015",
+  "FactoryID": "FAC-005",
+  "FactoryName": "Rayuga Auto Components - Nagpur",
+  "City": "Nagpur",
+  "State": "Maharashtra",
+  "Latitude": 21.176305,
+  "Longitude": 79.078316,
+  "SensorType": "Flow Sensor",
+  "Temperature": 41.48,
+  "Humidity": 44.16,
+  "Pressure": 2.49,
+  "Vibration": 2.23,
+  "Voltage": 212.76,
+  "Current": 13.26,
+  "BatteryLevel": 93.9,
+  "SignalStrength": 93.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-15T06:58:57",
+  "SensorID": "RYG-00090",
+  "FactoryID": "FAC-019",
+  "FactoryName": "Rayuga Auto Components - Vijayawada",
+  "City": "Vijayawada",
+  "State": "Andhra Pradesh",
+  "Latitude": 16.48366,
+  "Longitude": 80.605748,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 53.06,
+  "Humidity": 55.17,
+  "Pressure": 3.98,
+  "Vibration": 0.39,
+  "Voltage": 215.63,
+  "Current": 15.06,
+  "BatteryLevel": 83.6,
+  "SignalStrength": 62.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

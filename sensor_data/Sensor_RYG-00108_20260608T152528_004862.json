@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-08T15:25:28",
+  "SensorID": "RYG-00108",
+  "FactoryID": "FAC-016",
+  "FactoryName": "Rayuga Precision Works - Hyderabad",
+  "City": "Hyderabad",
+  "State": "Telangana",
+  "Latitude": 17.3426,
+  "Longitude": 78.505761,
+  "SensorType": "Gas Sensor",
+  "Temperature": 49.29,
+  "Humidity": 64.68,
+  "Pressure": 4.08,
+  "Vibration": 2.2,
+  "Voltage": 235.96,
+  "Current": 8.02,
+  "BatteryLevel": 83.2,
+  "SignalStrength": 75.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

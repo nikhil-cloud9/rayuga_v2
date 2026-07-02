@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T00:07:52",
+  "SensorID": "RYG-00021",
+  "FactoryID": "FAC-001",
+  "FactoryName": "Rayuga Precision Works - Kolkata",
+  "City": "Kolkata",
+  "State": "West Bengal",
+  "Latitude": 22.619708,
+  "Longitude": 88.399978,
+  "SensorType": "Gas Sensor",
+  "Temperature": 61.15,
+  "Humidity": 33.57,
+  "Pressure": 3.19,
+  "Vibration": 2.02,
+  "Voltage": 234.11,
+  "Current": 15.54,
+  "BatteryLevel": 65.0,
+  "SignalStrength": 93.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-09T21:42:36",
+  "SensorID": "RYG-00036",
+  "FactoryID": "FAC-007",
+  "FactoryName": "Rayuga Electronics Unit - Bhubaneswar",
+  "City": "Bhubaneswar",
+  "State": "Odisha",
+  "Latitude": 20.32685,
+  "Longitude": 85.793541,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 63.49,
+  "Humidity": 64.51,
+  "Pressure": 2.47,
+  "Vibration": 2.91,
+  "Voltage": 213.61,
+  "Current": 9.13,
+  "BatteryLevel": 89.3,
+  "SignalStrength": 86.4,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

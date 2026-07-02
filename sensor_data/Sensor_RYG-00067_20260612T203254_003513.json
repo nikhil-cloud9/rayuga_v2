@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-12T20:32:54",
+  "SensorID": "RYG-00067",
+  "FactoryID": "FAC-020",
+  "FactoryName": "Rayuga Auto Components - Hyderabad",
+  "City": "Hyderabad",
+  "State": "Telangana",
+  "Latitude": 17.416659,
+  "Longitude": 78.48273,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 38.74,
+  "Humidity": 61.88,
+  "Pressure": 4.66,
+  "Vibration": 2.58,
+  "Voltage": 223.79,
+  "Current": 15.05,
+  "BatteryLevel": 67.3,
+  "SignalStrength": 60.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

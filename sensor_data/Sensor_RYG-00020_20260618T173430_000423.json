@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-18T17:34:30",
+  "SensorID": "RYG-00020",
+  "FactoryID": "FAC-039",
+  "FactoryName": "Rayuga Textile Mill - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.729241,
+  "Longitude": 75.846177,
+  "SensorType": "Flow Sensor",
+  "Temperature": 59.4,
+  "Humidity": 47.56,
+  "Pressure": 2.81,
+  "Vibration": 2.71,
+  "Voltage": 217.36,
+  "Current": 14.95,
+  "BatteryLevel": 60.5,
+  "SignalStrength": 80.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

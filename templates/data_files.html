@@ -1,0 +1,165 @@
+{% extends "base.html" %}
+{% block title %}Data Files — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="container-fluid">
+  <div class="page-header">
+    <div class="eyebrow">RAW TELEMETRY ARCHIVE</div>
+    <h1 class="h3">JSON Data Files</h1>
+    <p class="text-muted mb-0">
+      Every sensor transmission is written to disk as an individual JSON document.
+      Browse, preview, or download the raw files below.
+    </p>
+  </div>
+
+  <div class="row g-3 mb-3">
+    <div class="col-6 col-md-3">
+      <div class="kpi-card kpi-volume">
+        <div class="kpi-label">Total JSON Files</div>
+        <div class="kpi-value" id="totalFiles">—</div>
+        <i class="bi bi-filetype-json kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="kpi-card">
+        <div class="kpi-label">Storage Folder</div>
+        <div class="kpi-value mono" style="font-size:1.05rem;">/sensor_data/</div>
+        <i class="bi bi-folder2-open kpi-icon"></i>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="kpi-card">
+        <div class="kpi-label">File Naming</div>
+        <div class="kpi-value mono" style="font-size:0.85rem; line-height:1.3;">Sensor_&lt;ID&gt;_&lt;Timestamp&gt;.json</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="kpi-card kpi-online">
+        <div class="kpi-label">Current Page</div>
+        <div class="kpi-value" id="currentPageLabel">—</div>
+        <i class="bi bi-list-ol kpi-icon"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="row g-2 align-items-center">
+      <div class="col-md-6">
+        <input type="text" class="form-control" id="fileSearchInput" placeholder="Search by Sensor ID, e.g. RYG-00042...">
+      </div>
+      <div class="col-md-3">
+        <select class="form-select" id="pageSizeSelect">
+          <option value="25">25 per page</option>
+          <option value="50" selected>50 per page</option>
+          <option value="100">100 per page</option>
+        </select>
+      </div>
+      <div class="col-md-3 text-md-end">
+        <span class="badge text-bg-light border" id="resultCount">0 files</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel mb-4">
+    <div class="table-responsive">
+      <table class="table data-table mb-0">
+        <thead>
+          <tr><th>Filename</th><th>Size</th><th class="text-end">Actions</th></tr>
+        </thead>
+        <tbody id="filesBody">
+          <tr><td colspan="3" class="text-center text-muted py-4">Loading files...</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="d-flex justify-content-between align-items-center mt-3">
+      <button class="btn btn-sm btn-outline-secondary" id="prevPageBtn"><i class="bi bi-chevron-left"></i> Prev</button>
+      <span class="mono small text-muted" id="pageInfo">Page 1</span>
+      <button class="btn btn-sm btn-outline-secondary" id="nextPageBtn">Next <i class="bi bi-chevron-right"></i></button>
+    </div>
+  </div>
+</div>
+
+<!-- JSON preview modal -->
+<div class="modal fade" id="jsonModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title mono" id="jsonModalTitle" style="font-size:0.95rem;">filename.json</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <pre class="mono" id="jsonModalBody" style="background:#0E2440; color:#9FE8EE; padding:1rem; border-radius:8px; font-size:0.82rem; white-space:pre-wrap;"></pre>
+      </div>
+      <div class="modal-footer">
+        <a href="#" class="btn btn-rayuga" id="jsonDownloadBtn"><i class="bi bi-download me-1"></i>Download File</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+let currentPage = 1;
+let totalPages = 1;
+
+function fmtSize(bytes) {
+  if (bytes < 1024) return bytes + ' B';
+  return (bytes / 1024).toFixed(1) + ' KB';
+}
+
+async function loadFiles() {
+  const search = document.getElementById('fileSearchInput').value;
+  const pageSize = document.getElementById('pageSizeSelect').value;
+  const params = new URLSearchParams({ page: currentPage, page_size: pageSize });
+  if (search) params.append('search', search);
+
+  const res = await fetch('/api/data-files?' + params.toString());
+  const d = await res.json();
+  totalPages = d.total_pages;
+
+  document.getElementById('totalFiles').textContent = d.total.toLocaleString();
+  document.getElementById('resultCount').textContent = d.total.toLocaleString() + ' files';
+  document.getElementById('currentPageLabel').textContent = `${currentPage} / ${totalPages}`;
+  document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${totalPages}`;
+
+  const tbody = document.getElementById('filesBody');
+  tbody.innerHTML = d.files.length ? d.files.map(f => `
+    <tr>
+      <td class="mono">${f.filename}</td>
+      <td class="mono">${fmtSize(f.size_bytes)}</td>
+      <td class="text-end">
+        <button class="btn btn-sm btn-outline-secondary me-1" onclick="previewFile('${f.filename}')"><i class="bi bi-eye"></i> View</button>
+        <a class="btn btn-sm btn-rayuga" href="/data-files/download/${f.filename}"><i class="bi bi-download"></i></a>
+      </td>
+    </tr>
+  `).join('') : '<tr><td colspan="3" class="text-center text-muted py-4">No matching JSON files found.</td></tr>';
+}
+
+async function previewFile(filename) {
+  const res = await fetch(`/api/data-files/${filename}`);
+  const data = await res.json();
+  document.getElementById('jsonModalTitle').textContent = filename;
+  document.getElementById('jsonModalBody').textContent = JSON.stringify(data, null, 2);
+  document.getElementById('jsonDownloadBtn').href = `/data-files/download/${filename}`;
+  new bootstrap.Modal(document.getElementById('jsonModal')).show();
+}
+
+document.getElementById('prevPageBtn').addEventListener('click', () => {
+  if (currentPage > 1) { currentPage--; loadFiles(); }
+});
+document.getElementById('nextPageBtn').addEventListener('click', () => {
+  if (currentPage < totalPages) { currentPage++; loadFiles(); }
+});
+
+let debounceTimer;
+document.getElementById('fileSearchInput').addEventListener('input', () => {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(() => { currentPage = 1; loadFiles(); }, 300);
+});
+document.getElementById('pageSizeSelect').addEventListener('change', () => { currentPage = 1; loadFiles(); });
+
+loadFiles();
+</script>
+{% endblock %}

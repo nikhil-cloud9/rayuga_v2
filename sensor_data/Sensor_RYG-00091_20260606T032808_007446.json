@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-06T03:28:08",
+  "SensorID": "RYG-00091",
+  "FactoryID": "FAC-009",
+  "FactoryName": "Rayuga Power Systems - Kanpur",
+  "City": "Kanpur",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.431871,
+  "Longitude": 80.335915,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 42.73,
+  "Humidity": 67.65,
+  "Pressure": 3.73,
+  "Vibration": 2.63,
+  "Voltage": 224.61,
+  "Current": 5.06,
+  "BatteryLevel": 83.3,
+  "SignalStrength": 78.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

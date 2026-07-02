@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-26T18:06:00",
+  "SensorID": "RYG-00047",
+  "FactoryID": "FAC-005",
+  "FactoryName": "Rayuga Auto Components - Vadodara",
+  "City": "Vadodara",
+  "State": "Gujarat",
+  "Latitude": 22.342334,
+  "Longitude": 73.138052,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 30.76,
+  "Humidity": 51.83,
+  "Pressure": 1.61,
+  "Vibration": 2.42,
+  "Voltage": 230.57,
+  "Current": 3.83,
+  "BatteryLevel": 89.0,
+  "SignalStrength": 80.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

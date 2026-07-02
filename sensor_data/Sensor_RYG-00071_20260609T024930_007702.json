@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-09T02:49:30",
+  "SensorID": "RYG-00071",
+  "FactoryID": "FAC-021",
+  "FactoryName": "Rayuga Electronics Unit - Bengaluru",
+  "City": "Bengaluru",
+  "State": "Karnataka",
+  "Latitude": 12.981257,
+  "Longitude": 77.579169,
+  "SensorType": "Flow Sensor",
+  "Temperature": 54.19,
+  "Humidity": 38.25,
+  "Pressure": 0.94,
+  "Vibration": 1.29,
+  "Voltage": 238.2,
+  "Current": 14.88,
+  "BatteryLevel": 61.5,
+  "SignalStrength": 85.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

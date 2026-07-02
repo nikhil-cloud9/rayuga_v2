@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T10:51:05",
+  "SensorID": "RYG-00046",
+  "FactoryID": "FAC-011",
+  "FactoryName": "Rayuga Heavy Industries - Bhubaneswar",
+  "City": "Bhubaneswar",
+  "State": "Odisha",
+  "Latitude": 20.296385,
+  "Longitude": 85.859772,
+  "SensorType": "Flow Sensor",
+  "Temperature": 33.15,
+  "Humidity": 69.81,
+  "Pressure": 4.0,
+  "Vibration": 3.13,
+  "Voltage": 238.35,
+  "Current": 7.67,
+  "BatteryLevel": 88.7,
+  "SignalStrength": 89.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

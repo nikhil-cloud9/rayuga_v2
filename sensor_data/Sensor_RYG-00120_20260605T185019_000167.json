@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-05T18:50:19",
+  "SensorID": "RYG-00120",
+  "FactoryID": "FAC-016",
+  "FactoryName": "Rayuga Steel Plant - Pune",
+  "City": "Pune",
+  "State": "Maharashtra",
+  "Latitude": 18.479705,
+  "Longitude": 73.82886,
+  "SensorType": "Gas Sensor",
+  "Temperature": 30.92,
+  "Humidity": 66.11,
+  "Pressure": 4.19,
+  "Vibration": 1.81,
+  "Voltage": 237.01,
+  "Current": 14.81,
+  "BatteryLevel": 80.7,
+  "SignalStrength": 84.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

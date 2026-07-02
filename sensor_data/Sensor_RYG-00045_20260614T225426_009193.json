@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T22:54:26",
+  "SensorID": "RYG-00045",
+  "FactoryID": "FAC-021",
+  "FactoryName": "Rayuga Heavy Industries - Ahmedabad",
+  "City": "Ahmedabad",
+  "State": "Gujarat",
+  "Latitude": 23.030418,
+  "Longitude": 72.57562,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 48.36,
+  "Humidity": 38.08,
+  "Pressure": 4.27,
+  "Vibration": 0.31,
+  "Voltage": 214.36,
+  "Current": 9.64,
+  "BatteryLevel": 3.6,
+  "SignalStrength": 27.2,
+  "DeviceStatus": "Offline",
+  "AlertStatus": "Offline"
+}

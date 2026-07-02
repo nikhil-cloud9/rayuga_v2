@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T17:00:20",
+  "SensorID": "RYG-00080",
+  "FactoryID": "FAC-040",
+  "FactoryName": "Rayuga Chemical Works - Coimbatore",
+  "City": "Coimbatore",
+  "State": "Tamil Nadu",
+  "Latitude": 11.032685,
+  "Longitude": 76.934179,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 53.85,
+  "Humidity": 65.26,
+  "Pressure": 2.82,
+  "Vibration": 8.67,
+  "Voltage": 238.33,
+  "Current": 7.38,
+  "BatteryLevel": 58.3,
+  "SignalStrength": 91.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

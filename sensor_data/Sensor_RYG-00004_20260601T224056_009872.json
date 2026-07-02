@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T22:40:56",
+  "SensorID": "RYG-00004",
+  "FactoryID": "FAC-035",
+  "FactoryName": "Rayuga Electronics Unit - Raipur",
+  "City": "Raipur",
+  "State": "Chhattisgarh",
+  "Latitude": 21.221284,
+  "Longitude": 81.644588,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 47.18,
+  "Humidity": 67.92,
+  "Pressure": 3.18,
+  "Vibration": 0.7,
+  "Voltage": 219.76,
+  "Current": 13.32,
+  "BatteryLevel": 58.6,
+  "SignalStrength": 77.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

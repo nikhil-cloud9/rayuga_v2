@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T16:30:59",
+  "SensorID": "RYG-00057",
+  "FactoryID": "FAC-017",
+  "FactoryName": "Rayuga Plastics Division - Kanpur",
+  "City": "Kanpur",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.42026,
+  "Longitude": 80.345324,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 60.74,
+  "Humidity": 40.55,
+  "Pressure": 3.54,
+  "Vibration": 7.86,
+  "Voltage": 230.47,
+  "Current": 8.44,
+  "BatteryLevel": 96.6,
+  "SignalStrength": 86.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

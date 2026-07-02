@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-18T06:36:09",
+  "SensorID": "RYG-00002",
+  "FactoryID": "FAC-006",
+  "FactoryName": "Rayuga Energy Plant - Bengaluru",
+  "City": "Bengaluru",
+  "State": "Karnataka",
+  "Latitude": 12.98927,
+  "Longitude": 77.633818,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 33.24,
+  "Humidity": 57.92,
+  "Pressure": 0.94,
+  "Vibration": 1.74,
+  "Voltage": 222.42,
+  "Current": 5.25,
+  "BatteryLevel": 67.9,
+  "SignalStrength": 62.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T01:55:22",
+  "SensorID": "RYG-00048",
+  "FactoryID": "FAC-038",
+  "FactoryName": "Rayuga Energy Plant - Mysuru",
+  "City": "Mysuru",
+  "State": "Karnataka",
+  "Latitude": 12.33996,
+  "Longitude": 76.646368,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 34.64,
+  "Humidity": 39.35,
+  "Pressure": 3.87,
+  "Vibration": 1.32,
+  "Voltage": 212.47,
+  "Current": 15.48,
+  "BatteryLevel": 70.8,
+  "SignalStrength": 85.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

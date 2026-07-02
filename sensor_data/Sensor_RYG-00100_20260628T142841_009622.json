@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-28T14:28:41",
+  "SensorID": "RYG-00100",
+  "FactoryID": "FAC-021",
+  "FactoryName": "Rayuga Chemical Works - Kolkata",
+  "City": "Kolkata",
+  "State": "West Bengal",
+  "Latitude": 22.56051,
+  "Longitude": 88.335066,
+  "SensorType": "Energy Meter",
+  "Temperature": 32.8,
+  "Humidity": 67.71,
+  "Pressure": 1.48,
+  "Vibration": 0.43,
+  "Voltage": 214.49,
+  "Current": 3.94,
+  "BatteryLevel": 67.1,
+  "SignalStrength": 94.4,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

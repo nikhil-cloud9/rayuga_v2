@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-05T08:55:54",
+  "SensorID": "RYG-00117",
+  "FactoryID": "FAC-018",
+  "FactoryName": "Rayuga Energy Plant - Warangal",
+  "City": "Warangal",
+  "State": "Telangana",
+  "Latitude": 17.954382,
+  "Longitude": 79.569935,
+  "SensorType": "Gas Sensor",
+  "Temperature": 47.98,
+  "Humidity": 30.88,
+  "Pressure": 4.97,
+  "Vibration": 2.33,
+  "Voltage": 239.62,
+  "Current": 15.25,
+  "BatteryLevel": 73.4,
+  "SignalStrength": 86.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

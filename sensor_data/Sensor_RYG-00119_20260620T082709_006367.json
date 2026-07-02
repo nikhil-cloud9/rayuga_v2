@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-20T08:27:09",
+  "SensorID": "RYG-00119",
+  "FactoryID": "FAC-031",
+  "FactoryName": "Rayuga Textile Mill - Bhopal",
+  "City": "Bhopal",
+  "State": "Madhya Pradesh",
+  "Latitude": 23.258758,
+  "Longitude": 77.438416,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 48.68,
+  "Humidity": 68.35,
+  "Pressure": 1.1,
+  "Vibration": 3.02,
+  "Voltage": 226.53,
+  "Current": 13.05,
+  "BatteryLevel": 89.9,
+  "SignalStrength": 61.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

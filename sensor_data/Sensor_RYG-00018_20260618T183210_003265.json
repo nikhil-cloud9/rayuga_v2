@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-18T18:32:10",
+  "SensorID": "RYG-00018",
+  "FactoryID": "FAC-009",
+  "FactoryName": "Rayuga Plastics Division - Ludhiana",
+  "City": "Ludhiana",
+  "State": "Punjab",
+  "Latitude": 30.8872,
+  "Longitude": 75.907033,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 46.93,
+  "Humidity": 42.84,
+  "Pressure": 1.76,
+  "Vibration": 2.54,
+  "Voltage": 223.41,
+  "Current": 11.8,
+  "BatteryLevel": 52.7,
+  "SignalStrength": 70.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

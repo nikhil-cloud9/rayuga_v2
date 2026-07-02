@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-03T23:36:39",
+  "SensorID": "RYG-00095",
+  "FactoryID": "FAC-027",
+  "FactoryName": "Rayuga Plastics Division - Jaipur",
+  "City": "Jaipur",
+  "State": "Rajasthan",
+  "Latitude": 26.892261,
+  "Longitude": 75.776299,
+  "SensorType": "Gas Sensor",
+  "Temperature": 51.69,
+  "Humidity": 69.65,
+  "Pressure": 3.54,
+  "Vibration": 1.18,
+  "Voltage": 219.27,
+  "Current": 8.74,
+  "BatteryLevel": 13.5,
+  "SignalStrength": 65.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Low Battery"
+}

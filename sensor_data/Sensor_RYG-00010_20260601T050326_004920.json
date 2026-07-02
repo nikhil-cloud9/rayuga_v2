@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T05:03:26",
+  "SensorID": "RYG-00010",
+  "FactoryID": "FAC-019",
+  "FactoryName": "Rayuga Precision Works - Surat",
+  "City": "Surat",
+  "State": "Gujarat",
+  "Latitude": 21.124782,
+  "Longitude": 72.80389,
+  "SensorType": "Energy Meter",
+  "Temperature": 32.69,
+  "Humidity": 42.69,
+  "Pressure": 3.01,
+  "Vibration": 2.49,
+  "Voltage": 226.19,
+  "Current": 11.76,
+  "BatteryLevel": 96.5,
+  "SignalStrength": 72.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

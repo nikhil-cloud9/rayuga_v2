@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T06:46:57",
+  "SensorID": "RYG-00050",
+  "FactoryID": "FAC-017",
+  "FactoryName": "Rayuga Electronics Unit - Warangal",
+  "City": "Warangal",
+  "State": "Telangana",
+  "Latitude": 17.985873,
+  "Longitude": 79.575518,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 35.61,
+  "Humidity": 47.98,
+  "Pressure": 4.33,
+  "Vibration": 1.9,
+  "Voltage": 219.9,
+  "Current": 10.26,
+  "BatteryLevel": 65.6,
+  "SignalStrength": 21.2,
+  "DeviceStatus": "Offline",
+  "AlertStatus": "Offline"
+}

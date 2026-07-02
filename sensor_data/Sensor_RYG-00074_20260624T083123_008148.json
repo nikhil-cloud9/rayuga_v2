@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T08:31:23",
+  "SensorID": "RYG-00074",
+  "FactoryID": "FAC-022",
+  "FactoryName": "Rayuga Energy Plant - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.676597,
+  "Longitude": 75.874124,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 38.73,
+  "Humidity": 61.91,
+  "Pressure": 2.95,
+  "Vibration": 0.58,
+  "Voltage": 216.37,
+  "Current": 7.98,
+  "BatteryLevel": 79.2,
+  "SignalStrength": 79.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

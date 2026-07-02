@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-05-31T02:32:57",
+  "SensorID": "RYG-00114",
+  "FactoryID": "FAC-021",
+  "FactoryName": "Rayuga Auto Components - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.752173,
+  "Longitude": 75.866947,
+  "SensorType": "Energy Meter",
+  "Temperature": 53.38,
+  "Humidity": 52.02,
+  "Pressure": 2.45,
+  "Vibration": 1.03,
+  "Voltage": 219.49,
+  "Current": 15.92,
+  "BatteryLevel": 52.7,
+  "SignalStrength": 90.8,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

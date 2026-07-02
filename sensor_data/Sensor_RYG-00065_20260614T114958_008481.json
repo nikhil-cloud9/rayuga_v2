@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T11:49:58",
+  "SensorID": "RYG-00065",
+  "FactoryID": "FAC-027",
+  "FactoryName": "Rayuga Auto Components - Pune",
+  "City": "Pune",
+  "State": "Maharashtra",
+  "Latitude": 18.488336,
+  "Longitude": 73.899149,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 47.51,
+  "Humidity": 36.68,
+  "Pressure": 3.37,
+  "Vibration": 2.45,
+  "Voltage": 222.56,
+  "Current": 3.37,
+  "BatteryLevel": 62.3,
+  "SignalStrength": 95.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

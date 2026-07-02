@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-19T22:26:37",
+  "SensorID": "RYG-00049",
+  "FactoryID": "FAC-034",
+  "FactoryName": "Rayuga Chemical Works - Vadodara",
+  "City": "Vadodara",
+  "State": "Gujarat",
+  "Latitude": 22.299122,
+  "Longitude": 73.189567,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 53.96,
+  "Humidity": 34.15,
+  "Pressure": 1.42,
+  "Vibration": 1.68,
+  "Voltage": 236.23,
+  "Current": 4.01,
+  "BatteryLevel": 62.2,
+  "SignalStrength": 97.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

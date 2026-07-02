@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-23T01:57:51",
+  "SensorID": "RYG-00113",
+  "FactoryID": "FAC-035",
+  "FactoryName": "Rayuga Textile Mill - Thiruvananthapuram",
+  "City": "Thiruvananthapuram",
+  "State": "Kerala",
+  "Latitude": 8.570647,
+  "Longitude": 76.913608,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 45.75,
+  "Humidity": 42.03,
+  "Pressure": 4.42,
+  "Vibration": 1.25,
+  "Voltage": 223.0,
+  "Current": 7.19,
+  "BatteryLevel": 41.3,
+  "SignalStrength": 90.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

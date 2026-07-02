@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T22:04:18",
+  "SensorID": "RYG-00006",
+  "FactoryID": "FAC-022",
+  "FactoryName": "Rayuga Precision Works - Indore",
+  "City": "Indore",
+  "State": "Madhya Pradesh",
+  "Latitude": 22.703625,
+  "Longitude": 75.823248,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 64.86,
+  "Humidity": 33.29,
+  "Pressure": 1.08,
+  "Vibration": 0.1,
+  "Voltage": 237.68,
+  "Current": 14.63,
+  "BatteryLevel": 13.7,
+  "SignalStrength": 93.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Low Battery"
+}

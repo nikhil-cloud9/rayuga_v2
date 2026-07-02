@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-28T17:33:44",
+  "SensorID": "RYG-00064",
+  "FactoryID": "FAC-011",
+  "FactoryName": "Rayuga Power Systems - Chennai",
+  "City": "Chennai",
+  "State": "Tamil Nadu",
+  "Latitude": 13.125276,
+  "Longitude": 80.244374,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 33.69,
+  "Humidity": 55.06,
+  "Pressure": 4.38,
+  "Vibration": 2.77,
+  "Voltage": 233.66,
+  "Current": 6.77,
+  "BatteryLevel": 54.5,
+  "SignalStrength": 70.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

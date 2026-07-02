@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-21T06:51:23",
+  "SensorID": "RYG-00081",
+  "FactoryID": "FAC-013",
+  "FactoryName": "Rayuga Power Systems - Vijayawada",
+  "City": "Vijayawada",
+  "State": "Andhra Pradesh",
+  "Latitude": 16.52348,
+  "Longitude": 80.620464,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 42.46,
+  "Humidity": 45.25,
+  "Pressure": 5.26,
+  "Vibration": 0.32,
+  "Voltage": 221.59,
+  "Current": 9.6,
+  "BatteryLevel": 59.7,
+  "SignalStrength": 98.5,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

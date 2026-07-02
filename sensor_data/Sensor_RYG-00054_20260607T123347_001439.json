@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-07T12:33:47",
+  "SensorID": "RYG-00054",
+  "FactoryID": "FAC-034",
+  "FactoryName": "Rayuga Heavy Industries - Dehradun",
+  "City": "Dehradun",
+  "State": "Uttarakhand",
+  "Latitude": 30.336854,
+  "Longitude": 78.043368,
+  "SensorType": "Gas Sensor",
+  "Temperature": 59.9,
+  "Humidity": 61.32,
+  "Pressure": 4.88,
+  "Vibration": 3.49,
+  "Voltage": 215.73,
+  "Current": 7.67,
+  "BatteryLevel": 66.8,
+  "SignalStrength": 92.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

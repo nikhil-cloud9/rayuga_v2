@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-16T15:46:08",
+  "SensorID": "RYG-00069",
+  "FactoryID": "FAC-035",
+  "FactoryName": "Rayuga Chemical Works - Durgapur",
+  "City": "Durgapur",
+  "State": "West Bengal",
+  "Latitude": 23.505515,
+  "Longitude": 87.312841,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 59.56,
+  "Humidity": 57.64,
+  "Pressure": 9.33,
+  "Vibration": 2.31,
+  "Voltage": 218.13,
+  "Current": 10.76,
+  "BatteryLevel": 81.8,
+  "SignalStrength": 63.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Critical"
+}

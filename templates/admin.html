@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}Admin — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="container-fluid">
+  <div class="page-header">
+    <div class="eyebrow">SYSTEM ADMINISTRATION</div>
+    <h1 class="h3">Admin Console</h1>
+    <p class="text-muted mb-0">Operational overview of the Rayuga sensor network.</p>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-6 col-lg-3">
+      <div class="kpi-card"><div class="kpi-label">Total Devices</div><div class="kpi-value" id="totalDevices">—</div><i class="bi bi-cpu kpi-icon"></i></div>
+    </div>
+    <div class="col-6 col-lg-3">
+      <div class="kpi-card kpi-online"><div class="kpi-label">Online Devices</div><div class="kpi-value" id="onlineDevices">—</div><i class="bi bi-wifi kpi-icon"></i></div>
+    </div>
+    <div class="col-6 col-lg-3">
+      <div class="kpi-card kpi-offline"><div class="kpi-label">Offline Devices</div><div class="kpi-value" id="offlineDevices">—</div><i class="bi bi-wifi-off kpi-icon"></i></div>
+    </div>
+    <div class="col-6 col-lg-3">
+      <div class="kpi-card kpi-alert"><div class="kpi-label">Alert Count</div><div class="kpi-value" id="alertCount">—</div><i class="bi bi-exclamation-triangle kpi-icon"></i></div>
+    </div>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-lg-4">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Data Volume</span></div>
+        <div class="spec-box mb-2">
+          <div class="spec-label">Daily Data Generated</div>
+          <div class="spec-value" id="dailyVolume" style="font-size:1.6rem;">—</div>
+        </div>
+        <p class="text-muted small mb-0">Total telemetry records currently held in the operational database.</p>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Network Coverage</span></div>
+        <div class="spec-box mb-2">
+          <div class="spec-label">Cities Covered</div>
+          <div class="spec-value" id="citiesCovered" style="font-size:1.6rem;">—</div>
+        </div>
+        <p class="text-muted small mb-0">Distinct Indian cities with active Rayuga deployments.</p>
+      </div>
+    </div>
+    <div class="col-lg-4">
+      <div class="panel h-100">
+        <div class="panel-title"><span>Facilities</span></div>
+        <div class="spec-box mb-2">
+          <div class="spec-label">Factories Monitored</div>
+          <div class="spec-value" id="factoriesCovered" style="font-size:1.6rem;">—</div>
+        </div>
+        <p class="text-muted small mb-0">Partner factory sites instrumented with Rayuga sensors.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel mb-4">
+    <div class="panel-title"><span>System Notes</span></div>
+    <ul class="text-muted small mb-0">
+      <li>Telemetry is captured from each registered sensor at regular intervals and stored centrally for monitoring and reporting.</li>
+      <li>Devices that miss multiple consecutive transmissions are automatically flagged as Offline.</li>
+      <li>Alert thresholds are evaluated per reading; Critical alerts take priority for operator triage.</li>
+      <li>Battery levels below 15% are flagged for preventive maintenance scheduling.</li>
+    </ul>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+async function loadAdminStats() {
+  const res = await fetch('/api/admin/stats');
+  const d = await res.json();
+  document.getElementById('totalDevices').textContent = d.total_devices.toLocaleString();
+  document.getElementById('onlineDevices').textContent = d.online_devices.toLocaleString();
+  document.getElementById('offlineDevices').textContent = d.offline_devices.toLocaleString();
+  document.getElementById('alertCount').textContent = d.alert_count.toLocaleString();
+  document.getElementById('dailyVolume').textContent = d.daily_data_generated.toLocaleString();
+  document.getElementById('citiesCovered').textContent = d.cities_covered.toLocaleString();
+  document.getElementById('factoriesCovered').textContent = d.factories_covered.toLocaleString();
+}
+loadAdminStats();
+</script>
+{% endblock %}

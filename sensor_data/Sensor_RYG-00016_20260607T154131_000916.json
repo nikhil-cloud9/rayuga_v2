@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-07T15:41:31",
+  "SensorID": "RYG-00016",
+  "FactoryID": "FAC-030",
+  "FactoryName": "Rayuga Power Systems - Lucknow",
+  "City": "Lucknow",
+  "State": "Uttar Pradesh",
+  "Latitude": 26.817963,
+  "Longitude": 80.946123,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 36.57,
+  "Humidity": 41.06,
+  "Pressure": 4.77,
+  "Vibration": 1.97,
+  "Voltage": 226.24,
+  "Current": 15.75,
+  "BatteryLevel": 88.7,
+  "SignalStrength": 82.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

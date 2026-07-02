@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-05T10:07:03",
+  "SensorID": "RYG-00011",
+  "FactoryID": "FAC-030",
+  "FactoryName": "Rayuga Chemical Works - Visakhapatnam",
+  "City": "Visakhapatnam",
+  "State": "Andhra Pradesh",
+  "Latitude": 17.723448,
+  "Longitude": 83.206513,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 29.96,
+  "Humidity": 52.81,
+  "Pressure": 1.77,
+  "Vibration": 1.72,
+  "Voltage": 236.91,
+  "Current": 3.92,
+  "BatteryLevel": 96.2,
+  "SignalStrength": 67.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

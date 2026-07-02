@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-20T06:58:27",
+  "SensorID": "RYG-00043",
+  "FactoryID": "FAC-030",
+  "FactoryName": "Rayuga Steel Plant - Mumbai",
+  "City": "Mumbai",
+  "State": "Maharashtra",
+  "Latitude": 19.124531,
+  "Longitude": 72.85422,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 35.03,
+  "Humidity": 59.66,
+  "Pressure": 4.34,
+  "Vibration": 2.66,
+  "Voltage": 237.43,
+  "Current": 13.13,
+  "BatteryLevel": 82.2,
+  "SignalStrength": 75.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-29T02:49:39",
+  "SensorID": "RYG-00082",
+  "FactoryID": "FAC-005",
+  "FactoryName": "Rayuga Textile Mill - Nagpur",
+  "City": "Nagpur",
+  "State": "Maharashtra",
+  "Latitude": 21.120284,
+  "Longitude": 79.085714,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 51.08,
+  "Humidity": 43.04,
+  "Pressure": 2.11,
+  "Vibration": 1.96,
+  "Voltage": 215.38,
+  "Current": 3.14,
+  "BatteryLevel": 56.0,
+  "SignalStrength": 80.4,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

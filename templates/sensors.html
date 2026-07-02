@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block title %}Sensors — Rayuga Smart Factory IoT Platform{% endblock %}
+{% block content %}
+
+<div class="container-fluid">
+  <div class="page-header">
+    <div class="eyebrow">DEVICE FLEET</div>
+    <h1 class="h3">All Sensors</h1>
+    <p class="text-muted mb-0">Live readings from every sensor registered on the Rayuga network.</p>
+  </div>
+
+  <div class="filter-bar">
+    <div class="row g-2 align-items-center">
+      <div class="col-md-3">
+        <input type="text" class="form-control" id="searchInput" placeholder="Search Sensor ID or Factory...">
+      </div>
+      <div class="col-md-3">
+        <select class="form-select" id="typeFilter"><option value="">All Sensor Types</option></select>
+      </div>
+      <div class="col-md-3">
+        <select class="form-select" id="cityFilter"><option value="">All Cities</option></select>
+      </div>
+      <div class="col-md-2">
+        <select class="form-select" id="statusFilter"><option value="">All Status</option></select>
+      </div>
+      <div class="col-md-1 text-end">
+        <span class="badge text-bg-light border" id="resultCount">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel mb-4">
+    <div class="table-responsive">
+      <table class="table data-table mb-0">
+        <thead>
+          <tr>
+            <th>Sensor ID</th><th>Factory</th><th>City</th><th>Type</th>
+            <th>Temp (°C)</th><th>Humidity (%)</th><th>Pressure (bar)</th>
+            <th>Vibration</th><th>Voltage (V)</th><th>Current (A)</th>
+            <th>Battery</th><th>Signal</th><th>Status</th><th>Alert</th><th>Updated</th>
+          </tr>
+        </thead>
+        <tbody id="sensorsBody">
+          <tr><td colspan="15" class="text-center text-muted py-4">Loading sensors...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+async function loadFilters() {
+  const res = await fetch('/api/filters');
+  const d = await res.json();
+  const typeSel = document.getElementById('typeFilter');
+  const citySel = document.getElementById('cityFilter');
+  const statusSel = document.getElementById('statusFilter');
+  d.types.forEach(t => typeSel.insertAdjacentHTML('beforeend', `<option value="${t}">${t}</option>`));
+  d.cities.forEach(c => citySel.insertAdjacentHTML('beforeend', `<option value="${c}">${c}</option>`));
+  d.statuses.forEach(s => statusSel.insertAdjacentHTML('beforeend', `<option value="${s}">${s}</option>`));
+}
+
+function rowHTML(r) {
+  return `
+    <tr>
+      <td><a class="sensor-id-link" href="/device/${r.sensor_id}">${r.sensor_id}</a></td>
+      <td>${r.factory_name}</td>
+      <td>${r.city}</td>
+      <td>${r.sensor_type}</td>
+      <td class="mono">${r.temperature}</td>
+      <td class="mono">${r.humidity}</td>
+      <td class="mono">${r.pressure}</td>
+      <td class="mono">${r.vibration}</td>
+      <td class="mono">${r.voltage}</td>
+      <td class="mono">${r.current}</td>
+      <td class="mono">${r.battery_level}%</td>
+      <td class="mono">${r.signal_strength}%</td>
+      <td>${statusPillHTML(r.device_status)}</td>
+      <td>${alertPillHTML(r.alert_status)}</td>
+      <td class="mono">${timeAgo(r.last_updated)}</td>
+    </tr>
+  `;
+}
+
+async function loadSensors() {
+  const params = new URLSearchParams();
+  const search = document.getElementById('searchInput').value;
+  const type = document.getElementById('typeFilter').value;
+  const city = document.getElementById('cityFilter').value;
+  const status = document.getElementById('statusFilter').value;
+  if (search) params.append('search', search);
+  if (type) params.append('type', type);
+  if (city) params.append('city', city);
+  if (status) params.append('status', status);
+
+  const res = await fetch('/api/sensors?' + params.toString());
+  const data = await res.json();
+  document.getElementById('resultCount').textContent = data.length + ' sensors';
+  const tbody = document.getElementById('sensorsBody');
+  tbody.innerHTML = data.length
+    ? data.map(rowHTML).join('')
+    : '<tr><td colspan="15" class="text-center text-muted py-4">No sensors match these filters.</td></tr>';
+}
+
+let debounceTimer;
+document.getElementById('searchInput').addEventListener('input', () => {
+  clearTimeout(debounceTimer);
+  debounceTimer = setTimeout(loadSensors, 300);
+});
+['typeFilter', 'cityFilter', 'statusFilter'].forEach(id =>
+  document.getElementById(id).addEventListener('change', loadSensors)
+);
+
+loadFilters();
+loadSensors();
+</script>
+{% endblock %}

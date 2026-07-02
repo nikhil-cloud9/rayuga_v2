@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-04T00:07:48",
+  "SensorID": "RYG-00060",
+  "FactoryID": "FAC-001",
+  "FactoryName": "Rayuga Precision Works - Patna",
+  "City": "Patna",
+  "State": "Bihar",
+  "Latitude": 25.599268,
+  "Longitude": 85.130369,
+  "SensorType": "Temperature Sensor",
+  "Temperature": 56.93,
+  "Humidity": 40.24,
+  "Pressure": 3.37,
+  "Vibration": 0.29,
+  "Voltage": 239.01,
+  "Current": 12.72,
+  "BatteryLevel": 87.7,
+  "SignalStrength": 70.3,
+  "DeviceStatus": "Maintenance",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-04T10:53:03",
+  "SensorID": "RYG-00106",
+  "FactoryID": "FAC-020",
+  "FactoryName": "Rayuga Precision Works - Mysuru",
+  "City": "Mysuru",
+  "State": "Karnataka",
+  "Latitude": 12.323579,
+  "Longitude": 76.605777,
+  "SensorType": "Flow Sensor",
+  "Temperature": 48.94,
+  "Humidity": 41.25,
+  "Pressure": 4.37,
+  "Vibration": 1.5,
+  "Voltage": 226.06,
+  "Current": 14.01,
+  "BatteryLevel": 71.1,
+  "SignalStrength": 88.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

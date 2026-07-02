@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-14T07:35:34",
+  "SensorID": "RYG-00088",
+  "FactoryID": "FAC-029",
+  "FactoryName": "Rayuga Power Systems - Kochi",
+  "City": "Kochi",
+  "State": "Kerala",
+  "Latitude": 9.923874,
+  "Longitude": 76.307985,
+  "SensorType": "Gas Sensor",
+  "Temperature": 63.92,
+  "Humidity": 61.35,
+  "Pressure": 4.25,
+  "Vibration": 1.59,
+  "Voltage": 225.72,
+  "Current": 16.1,
+  "BatteryLevel": 54.5,
+  "SignalStrength": 94.9,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

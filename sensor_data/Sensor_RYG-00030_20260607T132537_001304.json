@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-07T13:25:37",
+  "SensorID": "RYG-00030",
+  "FactoryID": "FAC-013",
+  "FactoryName": "Rayuga Steel Plant - Warangal",
+  "City": "Warangal",
+  "State": "Telangana",
+  "Latitude": 18.011791,
+  "Longitude": 79.619627,
+  "SensorType": "Vibration Sensor",
+  "Temperature": 56.76,
+  "Humidity": 40.39,
+  "Pressure": 2.5,
+  "Vibration": 0.19,
+  "Voltage": 225.74,
+  "Current": 15.35,
+  "BatteryLevel": 86.3,
+  "SignalStrength": 79.0,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-22T19:26:29",
+  "SensorID": "RYG-00084",
+  "FactoryID": "FAC-007",
+  "FactoryName": "Rayuga Electronics Unit - Mumbai",
+  "City": "Mumbai",
+  "State": "Maharashtra",
+  "Latitude": 19.115266,
+  "Longitude": 72.913744,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 43.06,
+  "Humidity": 69.71,
+  "Pressure": 4.11,
+  "Vibration": 0.64,
+  "Voltage": 226.26,
+  "Current": 14.49,
+  "BatteryLevel": 47.6,
+  "SignalStrength": 92.1,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

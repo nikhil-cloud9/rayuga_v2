@@ -1,0 +1,6 @@
+Flask==3.0.3
+
+# Optional — only required if AZURE_UPLOAD_METHOD is enabled in azure_upload.py
+# azure-storage-file-datalake==12.16.0   # required for AZURE_UPLOAD_METHOD=api
+# paramiko==3.4.0                        # required for AZURE_UPLOAD_METHOD=sftp
+

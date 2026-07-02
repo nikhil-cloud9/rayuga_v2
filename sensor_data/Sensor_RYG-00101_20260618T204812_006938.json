@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-18T20:48:12",
+  "SensorID": "RYG-00101",
+  "FactoryID": "FAC-027",
+  "FactoryName": "Rayuga Steel Plant - Chandigarh",
+  "City": "Chandigarh",
+  "State": "Punjab",
+  "Latitude": 30.711126,
+  "Longitude": 76.82452,
+  "SensorType": "Energy Meter",
+  "Temperature": 35.69,
+  "Humidity": 32.03,
+  "Pressure": 1.63,
+  "Vibration": 2.63,
+  "Voltage": 217.35,
+  "Current": 8.19,
+  "BatteryLevel": 13.5,
+  "SignalStrength": 83.3,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Low Battery"
+}

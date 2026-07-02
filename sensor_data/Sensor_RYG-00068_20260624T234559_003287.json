@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-24T23:45:59",
+  "SensorID": "RYG-00068",
+  "FactoryID": "FAC-018",
+  "FactoryName": "Rayuga Precision Works - Pune",
+  "City": "Pune",
+  "State": "Maharashtra",
+  "Latitude": 18.536403,
+  "Longitude": 73.846547,
+  "SensorType": "Energy Meter",
+  "Temperature": 31.47,
+  "Humidity": 45.36,
+  "Pressure": 1.51,
+  "Vibration": 2.7,
+  "Voltage": 221.12,
+  "Current": 16.24,
+  "BatteryLevel": 78.0,
+  "SignalStrength": 83.7,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

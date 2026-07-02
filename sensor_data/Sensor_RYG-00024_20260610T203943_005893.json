@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-10T20:39:43",
+  "SensorID": "RYG-00024",
+  "FactoryID": "FAC-020",
+  "FactoryName": "Rayuga Plastics Division - Madurai",
+  "City": "Madurai",
+  "State": "Tamil Nadu",
+  "Latitude": 9.925968,
+  "Longitude": 78.080441,
+  "SensorType": "Flow Sensor",
+  "Temperature": 50.01,
+  "Humidity": 46.82,
+  "Pressure": 3.02,
+  "Vibration": 3.32,
+  "Voltage": 222.11,
+  "Current": 7.24,
+  "BatteryLevel": 60.9,
+  "SignalStrength": 69.6,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

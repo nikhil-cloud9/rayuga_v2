@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-01T18:43:34",
+  "SensorID": "RYG-00077",
+  "FactoryID": "FAC-040",
+  "FactoryName": "Rayuga Energy Plant - Chandigarh",
+  "City": "Chandigarh",
+  "State": "Punjab",
+  "Latitude": 30.751032,
+  "Longitude": 76.819681,
+  "SensorType": "Humidity Sensor",
+  "Temperature": 42.56,
+  "Humidity": 38.51,
+  "Pressure": 4.82,
+  "Vibration": 0.12,
+  "Voltage": 237.23,
+  "Current": 2.59,
+  "BatteryLevel": 81.4,
+  "SignalStrength": 99.2,
+  "DeviceStatus": "Online",
+  "AlertStatus": "Normal"
+}

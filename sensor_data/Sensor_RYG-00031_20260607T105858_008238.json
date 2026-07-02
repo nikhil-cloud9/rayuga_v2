@@ -1,0 +1,21 @@
+{
+  "Timestamp": "2026-06-07T10:58:58",
+  "SensorID": "RYG-00031",
+  "FactoryID": "FAC-008",
+  "FactoryName": "Rayuga Auto Components - Jodhpur",
+  "City": "Jodhpur",
+  "State": "Rajasthan",
+  "Latitude": 26.23271,
+  "Longitude": 73.026058,
+  "SensorType": "Pressure Sensor",
+  "Temperature": 45.28,
+  "Humidity": 56.64,
+  "Pressure": 3.96,
+  "Vibration": 1.77,
+  "Voltage": 232.03,
+  "Current": 8.25,
+  "BatteryLevel": 72.5,
+  "SignalStrength": 19.1,
+  "DeviceStatus": "Offline",
+  "AlertStatus": "Offline"
+}
